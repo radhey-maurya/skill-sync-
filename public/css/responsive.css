@@ -1,0 +1,154 @@
+/* SkillSync Responsive Breakpoints & Anti-Overlap Rules */
+
+/* Large Tablets & Small Laptops (<= 1024px) */
+@media screen and (max-width: 1024px) {
+  .how-it-works-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .dashboard-metrics-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .admin-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tablets (<= 768px) */
+@media screen and (max-width: 768px) {
+  .navbar .nav-menu {
+    display: none;
+    position: absolute;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    flex-direction: column;
+    padding: 20px;
+    border-bottom: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-modal);
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .navbar .nav-menu.mobile-active {
+    display: flex;
+  }
+
+  .hamburger-btn {
+    display: block;
+  }
+
+  .hero-heading {
+    font-size: 2.1rem;
+  }
+
+  .hero-subheading {
+    font-size: 1rem;
+  }
+
+  .how-it-works-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills-comparison-columns,
+  .skill-analysis-summary-box {
+    grid-template-columns: 1fr;
+  }
+
+  .missing-details-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .continue-learning-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .course-grid,
+  .youtube-grid,
+  .jobs-list-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-stats-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile Phones (<= 480px) */
+@media screen and (max-width: 480px) {
+  .hero-heading {
+    font-size: 1.75rem;
+  }
+
+  .hero-subheading {
+    font-size: 0.92rem;
+  }
+
+  .hero-cta-btns {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-cta-btns .btn {
+    width: 100%;
+  }
+
+  .how-it-works-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-stats-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .missing-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+
+  .match-score-card,
+  .gap-score-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .video-card-actions {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .task-item-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Defensive Safeguards Against Horizontal Overflow */
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+pre, code {
+  white-space: pre-wrap;
+  word-break: break-word;
+}

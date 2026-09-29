@@ -1,0 +1,4032 @@
+{
+  "users": [
+    {
+      "_id": "6ab62cfff0cb62c73575cae8",
+      "name": "Alex Morgan",
+      "email": "demo@skillsync.com",
+      "passwordHash": "$2a$10$WoUP02V0OOyPwuo6chRHjesoyF/DdRNzl1GxLMzpAK9pu.2W8UN.a",
+      "role": "User",
+      "profile": {
+        "phone": "+1 (555) 234-5678",
+        "college": "State University of Technology",
+        "degree": "B.S. in Computer Science",
+        "graduationYear": "2025",
+        "careerGoal": "Become a Senior Data Analyst & Analytics Engineer",
+        "preferredJobRole": "Data Analyst",
+        "preferredLocation": "Remote",
+        "experience": "1 year as Junior Analyst Intern working with SQL reports and Excel pivots.",
+        "projects": [
+          "E-commerce Sales Dashboard in Excel & Pandas",
+          "Customer Churn Exploration with Python & SQL"
+        ],
+        "certifications": [
+          "Google Data Analytics Professional Certificate",
+          "Python for Everybody Specialization"
+        ]
+      },
+      "skills": [
+        {
+          "name": "Python",
+          "level": " Beginner to Intermediate ",
+          "source": "resume"
+        },
+        {
+          "name": "SQL",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Pandas",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Excel",
+          "level": "Advanced",
+          "source": "profile"
+        },
+        {
+          "name": "Git",
+          "level": "Beginner",
+          "source": "profile"
+        }
+      ],
+      "resume": null,
+      "createdAt": "2026-09-25T08:12:47.145Z",
+      "updatedAt": "2026-09-29T00:33:27.417Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cae9",
+      "name": "SkillSync Administrator",
+      "email": "admin@skillsync.com",
+      "passwordHash": "$2a$10$jkhDUdDS/1H7wkRoHJnpROx/u7PkIyHlR2tcq78XTc.V4NIQBHGyy",
+      "role": "Admin",
+      "profile": {
+        "preferredJobRole": "Platform Administrator"
+      },
+      "skills": [
+        {
+          "name": "System Architecture",
+          "level": "Advanced",
+          "source": "profile"
+        }
+      ],
+      "createdAt": "2026-09-25T08:12:47.146Z",
+      "updatedAt": "2026-09-25T08:37:19.076Z"
+    },
+    {
+      "_id": "6ab63371a7d27039c4d109a2",
+      "name": "Shubham",
+      "email": "shubhamkushwah1989@gmail.com",
+      "passwordHash": "$2a$10$l4EEXJuZbSKAgfUyi2tbgOLHAFBMuxIPztpoYsUHmfFQS9eHVZkS2",
+      "role": "User",
+      "profile": {
+        "preferredJobRole": "Data Analyst",
+        "preferredLocation": "Remote",
+        "experience": "",
+        "projects": [],
+        "certifications": []
+      },
+      "skills": [],
+      "createdAt": "2026-09-25T08:40:17.351Z",
+      "isDisabled": true,
+      "updatedAt": "2026-09-25T11:01:30.503Z"
+    },
+    {
+      "_id": "6ab6508d88cb909917b48076",
+      "name": "Test Candidate",
+      "email": "testuser_1790333068924@skillsync.test",
+      "passwordHash": "$2a$10$7Yzbs1dwsdjKKL6MtugpH.eM3st2vm2U61QS7UBaIYarM/9CiFAw2",
+      "role": "User",
+      "profile": {
+        "preferredJobRole": "Data Analyst",
+        "preferredLocation": "Remote",
+        "experience": "",
+        "projects": [],
+        "certifications": []
+      },
+      "skills": [],
+      "createdAt": "2026-09-25T10:44:29.048Z"
+    },
+    {
+      "_id": "6ab650d288cb909917b48077",
+      "name": "Taylor Swift",
+      "email": "candidate_1790333138141@skillsync.test",
+      "passwordHash": "$2a$10$wHJnmw3sEMwejqUz624I1ePzlBYH.N5xMQNZKDWodvUtW.xMJuwam",
+      "role": "User",
+      "profile": {
+        "preferredJobRole": "Data Analyst",
+        "preferredLocation": "Remote",
+        "experience": "",
+        "projects": [],
+        "certifications": []
+      },
+      "skills": [],
+      "createdAt": "2026-09-25T10:45:38.297Z"
+    },
+    {
+      "_id": "6ab650f588cb909917b48078",
+      "name": "Taylor Swift",
+      "email": "candidate_1790333172925@skillsync.test",
+      "passwordHash": "$2a$10$5mKNFXTHpto6QhY.19EOvOSXfB.8b4nHeBlpuAUI2dCGCaEoG0Iuq",
+      "role": "User",
+      "profile": {
+        "preferredJobRole": "Data Analyst",
+        "preferredLocation": "Remote",
+        "experience": "",
+        "projects": [],
+        "certifications": []
+      },
+      "skills": [],
+      "createdAt": "2026-09-25T10:46:13.080Z"
+    },
+    {
+      "_id": "6ab651f788cb909917b48079",
+      "name": "Taylor Swift",
+      "email": "candidate_1790333431791@skillsync.test",
+      "passwordHash": "$2a$10$510hU9DaNQajQp8/LtKkx.2LnPLUgz1NQ4cyp2OVT2b04nF8G8KtS",
+      "role": "User",
+      "profile": {
+        "preferredJobRole": "Data Analyst",
+        "preferredLocation": "Remote",
+        "experience": "",
+        "projects": [],
+        "certifications": []
+      },
+      "skills": [],
+      "createdAt": "2026-09-25T10:50:31.948Z"
+    },
+    {
+      "_id": "6ab654da88cb909917b4807c",
+      "name": "Nisha",
+      "email": "nisha89202006@gmail.com",
+      "passwordHash": "$2a$10$a33yQTI4pPrFiXShKM740.V7.kZye2vVDwbPjuzFsMNWGrm50HZtu",
+      "role": "User",
+      "profile": {
+        "preferredJobRole": "Data Analyst",
+        "preferredLocation": "Remote",
+        "experience": "",
+        "projects": [],
+        "certifications": []
+      },
+      "skills": [
+        {
+          "name": "Python",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Excel",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "HTML",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "CSS",
+          "level": "Intermediate",
+          "source": "resume"
+        }
+      ],
+      "createdAt": "2026-09-25T11:02:50.733Z",
+      "resume": {
+        "filename": "resume-1790334220040-754313725.pdf",
+        "originalName": "Nisha_Job_Resume (2).pdf",
+        "path": "C:\\Users\\Dell\\Desktop\\skill sync\\uploads\\resumes\\resume-1790334220040-754313725.pdf",
+        "extractedData": {
+          "skills": [
+            "Python",
+            "Excel",
+            "HTML",
+            "CSS"
+          ],
+          "education": [
+            "Bachelor of Computer",
+            "UniversityYearResult"
+          ],
+          "experience": [],
+          "projects": [],
+          "certifications": []
+        },
+        "uploadedAt": "2026-09-25T11:03:40.330Z"
+      },
+      "updatedAt": "2026-09-25T11:03:40.340Z"
+    },
+    {
+      "_id": "6ab716dc0e24da8e206c25d0",
+      "name": "Test Candidate",
+      "email": "tester_1790383836072@skillsync.test",
+      "passwordHash": "$2a$10$Z0TDfOqrZcEy1/cb/If.uOyNhnguY5qnUGyhh4EXm9WLy2oToe7t.",
+      "role": "User",
+      "profile": {
+        "preferredJobRole": "Data Analyst",
+        "preferredLocation": "Remote",
+        "experience": "",
+        "projects": [],
+        "certifications": []
+      },
+      "skills": [],
+      "createdAt": "2026-09-26T00:50:36.159Z"
+    },
+    {
+      "_id": "6ab717758c0a586463865f82",
+      "name": "Test Candidate",
+      "email": "tester_1790383989367@skillsync.test",
+      "passwordHash": "$2a$10$YpPgaQ5/2zjGRt3KmrniLejYweIqdDj5D0kF8nvrBGZnd9iJpS902",
+      "role": "User",
+      "profile": {
+        "preferredJobRole": "Data Analyst",
+        "preferredLocation": "Remote",
+        "experience": "",
+        "projects": [],
+        "certifications": []
+      },
+      "skills": [
+        {
+          "name": "Python",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "SQL",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Pandas",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "NumPy",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Excel",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Power BI",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Tableau",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Git",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Docker",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "AWS",
+          "level": "Intermediate",
+          "source": "resume"
+        }
+      ],
+      "createdAt": "2026-09-26T00:53:09.456Z",
+      "resume": {
+        "filename": "pasted_resume.txt",
+        "originalName": "Pasted Resume Text",
+        "extractedData": {
+          "rawTextLength": 335,
+          "skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "NumPy",
+            "Excel",
+            "Power BI",
+            "Tableau",
+            "Git",
+            "Docker",
+            "AWS"
+          ],
+          "education": [],
+          "experience": [],
+          "projects": [],
+          "certifications": []
+        },
+        "uploadedAt": "2026-09-26T00:53:09.571Z"
+      },
+      "updatedAt": "2026-09-26T00:53:09.572Z"
+    },
+    {
+      "_id": "6ab717f1dbd64912a61012ba",
+      "name": "Test Candidate",
+      "email": "tester_1790384113107@skillsync.test",
+      "passwordHash": "$2a$10$q0LYxuqWSS0u.cQ47fiU3ul9PnN2/axKiCiDbML7XN/TasplxVubC",
+      "role": "User",
+      "profile": {
+        "preferredJobRole": "Data Analyst",
+        "preferredLocation": "Remote",
+        "experience": "",
+        "projects": [],
+        "certifications": []
+      },
+      "skills": [
+        {
+          "name": "Python",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "SQL",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Pandas",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "NumPy",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Excel",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Power BI",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Tableau",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Git",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Docker",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "AWS",
+          "level": "Intermediate",
+          "source": "resume"
+        }
+      ],
+      "createdAt": "2026-09-26T00:55:13.341Z",
+      "resume": {
+        "filename": "pasted_resume.txt",
+        "originalName": "Pasted Resume Text",
+        "extractedData": {
+          "rawTextLength": 335,
+          "skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "NumPy",
+            "Excel",
+            "Power BI",
+            "Tableau",
+            "Git",
+            "Docker",
+            "AWS"
+          ],
+          "education": [],
+          "experience": [],
+          "projects": [],
+          "certifications": []
+        },
+        "uploadedAt": "2026-09-26T00:55:13.524Z"
+      },
+      "updatedAt": "2026-09-26T00:55:13.526Z"
+    },
+    {
+      "_id": "6ab7181bdbd64912a61012bc",
+      "name": "Test Candidate",
+      "email": "tester_1790384155167@skillsync.test",
+      "passwordHash": "$2a$10$CULnWUdKwF/csTPSSWjOAObAMulbyF1Xr/xuymJxwMEvIkBtT3wB6",
+      "role": "User",
+      "profile": {
+        "preferredJobRole": "Data Analyst",
+        "preferredLocation": "Remote",
+        "experience": "",
+        "projects": [],
+        "certifications": []
+      },
+      "skills": [
+        {
+          "name": "Python",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "SQL",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Pandas",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "NumPy",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Excel",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Power BI",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Tableau",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Git",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Docker",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "AWS",
+          "level": "Intermediate",
+          "source": "resume"
+        }
+      ],
+      "createdAt": "2026-09-26T00:55:55.311Z",
+      "resume": {
+        "filename": "pasted_resume.txt",
+        "originalName": "Pasted Resume Text",
+        "extractedData": {
+          "rawTextLength": 335,
+          "skills": [
+            "Python",
+            "SQL",
+            "Pandas",
+            "NumPy",
+            "Excel",
+            "Power BI",
+            "Tableau",
+            "Git",
+            "Docker",
+            "AWS"
+          ],
+          "education": [],
+          "experience": [],
+          "projects": [],
+          "certifications": []
+        },
+        "uploadedAt": "2026-09-26T00:55:55.596Z"
+      },
+      "updatedAt": "2026-09-26T00:55:55.599Z"
+    },
+    {
+      "_id": "6abb076c90945dc89b365358",
+      "name": "Nisha kumari",
+      "email": "nishakum605@gmail.com",
+      "passwordHash": "$2a$10$pbMW.ZE78nNdxre2nltR8eG/dTH.G/SLWP1EiZhkxqHvLS1xOwDLK",
+      "role": "User",
+      "profile": {
+        "preferredJobRole": "Frontend Developer",
+        "preferredLocation": "Remote",
+        "experience": "",
+        "projects": [],
+        "certifications": []
+      },
+      "skills": [
+        {
+          "name": "Python",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "Excel",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "JavaScript",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "HTML",
+          "level": "Intermediate",
+          "source": "resume"
+        },
+        {
+          "name": "CSS",
+          "level": "Intermediate",
+          "source": "resume"
+        }
+      ],
+      "createdAt": "2026-09-29T00:33:48.914Z",
+      "resume": null,
+      "updatedAt": "2026-09-29T00:42:24.356Z"
+    }
+  ],
+  "skills": [
+    {
+      "_id": "6ab62cfff0cb62c73575cab3",
+      "name": "Python",
+      "category": "Programming",
+      "description": "General-purpose programming language widely used in data analysis, backend development, and AI/ML.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "High",
+      "estimatedLearningDuration": "4 Weeks",
+      "topics": [
+        "Syntax & Basics",
+        "Data Structures (Lists, Dicts)",
+        "Functions & Modules",
+        "OOP in Python",
+        "File I/O & Exception Handling"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cab4",
+      "name": "SQL",
+      "category": "Data Analytics",
+      "description": "Standard language for storing, manipulating and retrieving data in relational databases.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "High",
+      "estimatedLearningDuration": "3 Weeks",
+      "topics": [
+        "SQL Fundamentals",
+        "SELECT and WHERE",
+        "GROUP BY and Aggregations",
+        "JOIN (Inner, Left, Right)",
+        "Subqueries",
+        "CTE (Common Table Expressions)",
+        "Window Functions",
+        "SQL Projects",
+        "SQL Interview Practice"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cab5",
+      "name": "Pandas",
+      "category": "Data Analytics",
+      "description": "Fast, powerful, and flexible open source data analysis and manipulation tool for Python.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "High",
+      "estimatedLearningDuration": "2 Weeks",
+      "topics": [
+        "DataFrames & Series",
+        "Data Indexing & Filtering",
+        "Handling Missing Values",
+        "Grouping & Aggregations",
+        "Merging & Joining DataFrames"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cab6",
+      "name": "Excel",
+      "category": "Data Analytics",
+      "description": "Spreadsheet software for calculations, data analysis, pivot tables, and visualization.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "Medium",
+      "estimatedLearningDuration": "2 Weeks",
+      "topics": [
+        "VLOOKUP & XLOOKUP",
+        "Pivot Tables & Charts",
+        "Formulas & Functions",
+        "Data Validation",
+        "Conditional Formatting"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cab7",
+      "name": "Git",
+      "category": "Software Engineering",
+      "description": "Distributed version control system for tracking changes in source code during software development.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "High",
+      "estimatedLearningDuration": "1 Week",
+      "topics": [
+        "Git Init & Commit",
+        "Branching & Merging",
+        "Resolving Merge Conflicts",
+        "GitHub Pull Requests",
+        "Rebase & Stash"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cab8",
+      "name": "Power BI",
+      "category": "Data Analytics",
+      "description": "Interactive data visualization software product developed by Microsoft with primary focus on business intelligence.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "High",
+      "estimatedLearningDuration": "3 Weeks",
+      "topics": [
+        "Introduction to Power BI",
+        "Importing data & Data types",
+        "Basic visualizations",
+        "Power Query & Cleaning",
+        "Data modeling",
+        "DAX (Data Analysis Expressions)",
+        "Interactive Dashboards"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cab9",
+      "name": "Statistics",
+      "category": "Data Science",
+      "description": "Branch of mathematics dealing with data collection, analysis, interpretation, presentation, and organization.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "High",
+      "estimatedLearningDuration": "3 Weeks",
+      "topics": [
+        "Descriptive Statistics",
+        "Probability Distributions",
+        "Hypothesis Testing & p-values",
+        "Confidence Intervals",
+        "A/B Testing Basics"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575caba",
+      "name": "Machine Learning",
+      "category": "Machine Learning",
+      "description": "Algorithms and statistical models that computer systems use to perform tasks without explicit instructions.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "High",
+      "estimatedLearningDuration": "6 Weeks",
+      "topics": [
+        "Supervised Learning (Regression, Classification)",
+        "Unsupervised Learning (K-Means, PCA)",
+        "Model Evaluation & Metrics",
+        "Scikit-Learn Pipeline",
+        "Feature Engineering & Cross Validation"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cabb",
+      "name": "Tableau",
+      "category": "Data Analytics",
+      "description": "Visual analytics platform transforming the way we use data to solve problems.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "Medium",
+      "estimatedLearningDuration": "3 Weeks",
+      "topics": [
+        "Tableau Workspace & Connections",
+        "Calculated Fields",
+        "Parameters & Filters",
+        "Dashboard Storytelling",
+        "Tableau LOD Expressions"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cabc",
+      "name": "JavaScript",
+      "category": "Web Development",
+      "description": "High-level, just-in-time compiled language that conforms to the ECMAScript specification.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "High",
+      "estimatedLearningDuration": "4 Weeks",
+      "topics": [
+        "ES6+ Syntax & Scope",
+        "DOM Manipulation",
+        "Async/Await & Promises",
+        "Fetch API & REST",
+        "Closures & Prototypes"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cabd",
+      "name": "React",
+      "category": "Web Development",
+      "description": "Free and open-source front-end JavaScript library for building user interfaces based on components.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "High",
+      "estimatedLearningDuration": "4 Weeks",
+      "topics": [
+        "JSX & Components",
+        "Props & State Management",
+        "Hooks (useState, useEffect, useMemo)",
+        "Routing with React Router",
+        "Context API & Redux Toolkit"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cabe",
+      "name": "Node.js",
+      "category": "Web Development",
+      "description": "Open-source, cross-platform JavaScript runtime environment executing JavaScript code outside a web browser.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "High",
+      "estimatedLearningDuration": "3 Weeks",
+      "topics": [
+        "Node Event Loop & Modules",
+        "Express.js Routing & Middleware",
+        "REST API Architecture",
+        "JWT Authentication",
+        "Error Handling & Validation"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cabf",
+      "name": "Docker",
+      "category": "Cloud",
+      "description": "Set of platform as a service products using OS-level virtualization to deliver software in packages called containers.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "Medium",
+      "estimatedLearningDuration": "2 Weeks",
+      "topics": [
+        "Dockerfiles & Image Building",
+        "Container Lifecycle Management",
+        "Docker Volumes & Networking",
+        "Docker Compose Multi-Container",
+        "Deploying to Cloud Registry"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cac0",
+      "name": "AWS",
+      "category": "Cloud",
+      "description": "Comprehensive, evolving cloud computing platform provided by Amazon.",
+      "levels": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ],
+      "importance": "Medium",
+      "estimatedLearningDuration": "4 Weeks",
+      "topics": [
+        "AWS IAM & Security",
+        "EC2 & S3 Basics",
+        "AWS Lambda Serverless",
+        "RDS & DynamoDB",
+        "CloudWatch & Monitoring"
+      ],
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    }
+  ],
+  "jobs": [
+    {
+      "_id": "6ab62cfff0cb62c73575cac1",
+      "title": "Data Analyst",
+      "company": "Apex Analytics Corp",
+      "location": "New York, NY",
+      "workplaceType": "Hybrid",
+      "jobType": "Full-time",
+      "experience": "1-3 years",
+      "salary": "$75,000 - $95,000 / year",
+      "description": "Apex Analytics is looking for a data-driven Data Analyst to transform raw business data into actionable dashboards and strategic insights. You will collaborate with product, sales, and marketing teams to solve real-world problems.",
+      "responsibilities": [
+        "Extract and transform data from complex relational databases using SQL.",
+        "Design, build, and maintain executive Power BI and Excel dashboards.",
+        "Perform exploratory data analysis and statistical testing to detect trends and anomalies.",
+        "Collaborate with cross-functional stakeholders to translate business questions into analytical models."
+      ],
+      "requiredSkills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI",
+        "Statistics",
+        "Machine Learning"
+      ],
+      "preferredSkills": [
+        "Excel",
+        "Git",
+        "Tableau",
+        "AWS"
+      ],
+      "applicationUrl": "https://careers.apexanalytics.example.com/apply/data-analyst",
+      "createdAt": "2026-09-25T08:12:47.145Z",
+      "status": "Active"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cac2",
+      "title": "Junior Data Scientist",
+      "company": "NeuralSphere AI",
+      "location": "San Francisco, CA",
+      "workplaceType": "Remote",
+      "jobType": "Full-time",
+      "experience": "0-2 years",
+      "salary": "$90,000 - $115,000 / year",
+      "description": "Join NeuralSphere as a Junior Data Scientist. You will build predictive algorithms, apply statistical models, and work on end-to-end machine learning pipelines.",
+      "responsibilities": [
+        "Develop machine learning models for classification and forecasting.",
+        "Cleanse and preprocess structured and unstructured data using Pandas and NumPy.",
+        "Write clean, version-controlled Python code with Git.",
+        "Communicate data science findings clearly through visualizations."
+      ],
+      "requiredSkills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Statistics",
+        "Machine Learning",
+        "Git"
+      ],
+      "preferredSkills": [
+        "Docker",
+        "AWS",
+        "Power BI"
+      ],
+      "applicationUrl": "https://neuralsphere.example.com/jobs/junior-ds",
+      "createdAt": "2026-09-25T08:12:47.145Z",
+      "status": "Active"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cac3",
+      "title": "Frontend Developer",
+      "company": "PixelCraft Studios",
+      "location": "Austin, TX",
+      "workplaceType": "Remote",
+      "jobType": "Full-time",
+      "experience": "1-3 years",
+      "salary": "$80,000 - $105,000 / year",
+      "description": "We are seeking an enthusiastic Frontend Developer skilled in modern JavaScript and React to craft lightning-fast, accessible user interfaces.",
+      "responsibilities": [
+        "Translate Figma design mockups into pixel-perfect, responsive React components.",
+        "Manage application state cleanly and optimize rendering performance.",
+        "Integrate REST APIs and ensure robust error handling.",
+        "Maintain automated unit tests and participate in code reviews."
+      ],
+      "requiredSkills": [
+        "JavaScript",
+        "React",
+        "Git"
+      ],
+      "preferredSkills": [
+        "Node.js",
+        "Docker"
+      ],
+      "applicationUrl": "https://pixelcraft.example.com/careers/frontend",
+      "createdAt": "2026-09-25T08:12:47.145Z",
+      "status": "Active"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cac4",
+      "title": "Full Stack Engineer",
+      "company": "CloudFlow Tech",
+      "location": "Seattle, WA",
+      "workplaceType": "Hybrid",
+      "jobType": "Full-time",
+      "experience": "2-4 years",
+      "salary": "$105,000 - $135,000 / year",
+      "description": "CloudFlow Tech builds next-generation developer tooling. We need a Full Stack Engineer comfortable across React frontends and Node.js REST services.",
+      "responsibilities": [
+        "Architect robust RESTful APIs in Node.js and Express.",
+        "Develop responsive user interfaces using React and modern CSS.",
+        "Containerize applications using Docker and deploy to AWS.",
+        "Manage relational databases and write optimized SQL queries."
+      ],
+      "requiredSkills": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "SQL",
+        "Git"
+      ],
+      "preferredSkills": [
+        "Docker",
+        "AWS",
+        "Python"
+      ],
+      "applicationUrl": "https://cloudflow.example.com/openings/fullstack",
+      "createdAt": "2026-09-25T08:12:47.145Z",
+      "status": "Active"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cac5",
+      "title": "Business Intelligence Analyst",
+      "company": "MetroGlobal Logistics",
+      "location": "Chicago, IL",
+      "workplaceType": "On-site",
+      "jobType": "Full-time",
+      "experience": "2-4 years",
+      "salary": "$70,000 - $88,000 / year",
+      "description": "MetroGlobal is hiring a BI Analyst to lead data warehouse reporting, KPIs, and operational dashboards for supply chain performance.",
+      "responsibilities": [
+        "Build end-to-end Power BI reports connecting to enterprise SQL databases.",
+        "Write advanced DAX measures and clean data in Power Query.",
+        "Work with logistics leaders to establish metrics and automated alerts.",
+        "Audit data quality and document data dictionary definitions."
+      ],
+      "requiredSkills": [
+        "SQL",
+        "Power BI",
+        "Excel"
+      ],
+      "preferredSkills": [
+        "Python",
+        "Statistics",
+        "Tableau"
+      ],
+      "applicationUrl": "https://metroglobal.example.com/apply/bi-analyst",
+      "createdAt": "2026-09-25T08:12:47.145Z",
+      "status": "Active"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cac6",
+      "title": "Cloud DevOps Associate",
+      "company": "Synthetix Cloud",
+      "location": "Boston, MA",
+      "workplaceType": "Remote",
+      "jobType": "Full-time",
+      "experience": "1-3 years",
+      "salary": "$95,000 - $120,000 / year",
+      "description": "Build CI/CD pipelines, containerize microservices, and automate infrastructure deployments across multi-region cloud environments.",
+      "responsibilities": [
+        "Containerize services using Docker and manage deployments.",
+        "Provision and configure cloud resources on AWS.",
+        "Manage Git repositories and automate testing in CI/CD.",
+        "Implement monitoring, metrics, and incident recovery workflows."
+      ],
+      "requiredSkills": [
+        "Docker",
+        "AWS",
+        "Git",
+        "Python"
+      ],
+      "preferredSkills": [
+        "Node.js",
+        "JavaScript"
+      ],
+      "applicationUrl": "https://synthetix.example.com/careers/devops",
+      "createdAt": "2026-09-25T08:12:47.145Z",
+      "status": "Active"
+    }
+  ],
+  "applications": [
+    {
+      "_id": "6ab62cfff0cb62c73575caea",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "jobId": "6ab62cfff0cb62c73575cac1",
+      "jobTitle": "Data Analyst",
+      "company": "Apex Analytics Corp",
+      "location": "New York, NY",
+      "status": "Applied",
+      "appliedDate": "2026-09-22T08:12:47.146Z",
+      "notes": "Completed technical take-home assessment. Awaiting feedback.",
+      "applicationUrl": "https://careers.apexanalytics.example.com/apply/data-analyst",
+      "createdAt": "2026-09-25T08:12:47.146Z"
+    }
+  ],
+  "courses": [
+    {
+      "_id": "6ab62cfff0cb62c73575cac7",
+      "title": "Microsoft Power BI Desktop for Business Intelligence",
+      "skill": "Power BI",
+      "category": "Data Analytics",
+      "level": "Beginner",
+      "duration": "15 Hours",
+      "platform": "Udemy / Coursera",
+      "description": "Master Power BI Desktop for data analysis. Learn Power Query, data modeling, DAX formulas, and building interactive enterprise dashboards.",
+      "url": "https://www.coursera.org/learn/power-bi-desktop",
+      "rating": 4.8,
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cac8",
+      "title": "Complete SQL Bootcamp: Go from Zero to Hero",
+      "skill": "SQL",
+      "category": "SQL",
+      "level": "All Levels",
+      "duration": "20 Hours",
+      "platform": "Udemy",
+      "description": "Learn SQL from scratch! Query databases, use GROUP BY, JOINs, subqueries, CTEs, and advanced window functions with PostgreSQL.",
+      "url": "https://www.udemy.com/course/the-complete-sql-bootcamp/",
+      "rating": 4.9,
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cac9",
+      "title": "Practical Statistics for Data Scientists & Analysts",
+      "skill": "Statistics",
+      "category": "Data Science",
+      "level": "Intermediate",
+      "duration": "18 Hours",
+      "platform": "edX",
+      "description": "Essential statistical methods: exploratory data analysis, sampling distributions, hypothesis testing, regression analysis, and experimental design.",
+      "url": "https://www.edx.org/course/practical-statistics",
+      "rating": 4.7,
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575caca",
+      "title": "Machine Learning Specialization with Andrew Ng",
+      "skill": "Machine Learning",
+      "category": "Machine Learning",
+      "level": "Beginner to Intermediate",
+      "duration": "4 Weeks",
+      "platform": "Coursera / DeepLearning.AI",
+      "description": "Master fundamental machine learning concepts and how to apply them to build real-world AI applications with Python and Scikit-Learn.",
+      "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+      "rating": 4.9,
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cacb",
+      "title": "Python for Data Science and Machine Learning Bootcamp",
+      "skill": "Python",
+      "category": "Python",
+      "level": "Beginner",
+      "duration": "25 Hours",
+      "platform": "Udemy",
+      "description": "Learn how to use NumPy, Pandas, Seaborn, Matplotlib, Plotly, Scikit-Learn, and Python for comprehensive data science pipelines.",
+      "url": "https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/",
+      "rating": 4.8,
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cacc",
+      "title": "Data Analysis with Python and Pandas",
+      "skill": "Pandas",
+      "category": "Data Analytics",
+      "level": "Beginner",
+      "duration": "10 Hours",
+      "platform": "freeCodeCamp",
+      "description": "Understand tabular data manipulation, cleaning, aggregation, time series analysis, and visualization directly with Python Pandas.",
+      "url": "https://www.freecodecamp.org/learn/data-analysis-with-python/",
+      "rating": 4.8,
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cacd",
+      "title": "The Complete React Developer Course",
+      "skill": "React",
+      "category": "Web Development",
+      "level": "Intermediate",
+      "duration": "38 Hours",
+      "platform": "Udemy",
+      "description": "Build production-ready React apps with Hooks, Redux Toolkit, React Router, custom middleware, and responsive modern layouts.",
+      "url": "https://www.udemy.com/course/react-2nd-edition/",
+      "rating": 4.8,
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cace",
+      "title": "Node.js, Express, MongoDB & More: The Complete Bootcamp",
+      "skill": "Node.js",
+      "category": "Web Development",
+      "level": "Intermediate",
+      "duration": "42 Hours",
+      "platform": "Udemy",
+      "description": "Master backend web development. Build fast and scalable RESTful APIs with Node.js, Express, MongoDB, Mongoose, and JWT authentication.",
+      "url": "https://www.udemy.com/course/nodejs-express-mongodb-bootcamp/",
+      "rating": 4.9,
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cacf",
+      "title": "Docker & Kubernetes: The Practical Guide",
+      "skill": "Docker",
+      "category": "Cloud",
+      "level": "Beginner to Intermediate",
+      "duration": "23 Hours",
+      "platform": "Academind",
+      "description": "Learn Docker from scratch: containers, images, volumes, networking, Docker Compose, and deploying containerized applications.",
+      "url": "https://academind.com/courses/docker-kubernetes",
+      "rating": 4.8,
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cad0",
+      "title": "AWS Certified Cloud Practitioner Ultimate Training",
+      "skill": "AWS",
+      "category": "Cloud",
+      "level": "Beginner",
+      "duration": "14 Hours",
+      "platform": "Coursera",
+      "description": "Understand cloud computing fundamentals, key AWS services (EC2, S3, RDS, Lambda, IAM), billing, security, and cloud architecture.",
+      "url": "https://www.coursera.org/learn/aws-cloud-practitioner",
+      "rating": 4.7,
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cad1",
+      "title": "Git Complete: The Definitive Step-by-Step Guide",
+      "skill": "Git",
+      "category": "Git/GitHub",
+      "level": "All Levels",
+      "duration": "6 Hours",
+      "platform": "Udemy",
+      "description": "Understand Git branching, merging, rebasing, remote repository workflows, resolving merge conflicts, and GitHub collaboration best practices.",
+      "url": "https://www.udemy.com/course/git-complete/",
+      "rating": 4.8,
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    },
+    {
+      "_id": "6ab62cfff0cb62c73575cad2",
+      "title": "Data Structures & Algorithms in Python / JavaScript",
+      "skill": "DSA",
+      "category": "DSA",
+      "level": "Intermediate",
+      "duration": "30 Hours",
+      "platform": "Coursera",
+      "description": "Master binary search, linked lists, trees, graphs, sorting algorithms, and dynamic programming for technical coding interviews.",
+      "url": "https://www.coursera.org/specializations/data-structures-algorithms",
+      "rating": 4.7,
+      "createdAt": "2026-09-25T08:12:47.145Z"
+    }
+  ],
+  "learningPlans": [
+    {
+      "_id": "6ab62fd1a7d27039c4d10999",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "targetJob": "Data Analyst",
+      "targetJobId": "6ab62cfff0cb62c73575cac1",
+      "missingSkills": [
+        "Power BI",
+        "Statistics",
+        "Machine Learning"
+      ],
+      "timeframe": "1 Month",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "title": "Week 1 — Power BI: Introduction to Power BI",
+          "description": "Master Introduction to Power BI to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-1",
+              "text": "Watch: Power BI Full Course - Learn Power BI in 4 Hours",
+              "skill": "Power BI",
+              "topic": "Introduction to Power BI",
+              "completed": false,
+              "videoId": "AGrl-H87pRU",
+              "videoTitle": "Power BI Full Course - Learn Power BI in 4 Hours",
+              "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+            },
+            {
+              "id": "task-2",
+              "text": "Hands-on Practice: Build a micro-exercise applying Introduction to Power BI",
+              "skill": "Power BI",
+              "topic": "Introduction to Power BI",
+              "completed": false
+            },
+            {
+              "id": "task-3",
+              "text": "Review documentation and solve 2 challenge scenarios in Power BI",
+              "skill": "Power BI",
+              "topic": "Introduction to Power BI",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 2,
+          "title": "Week 2 — Statistics: Probability Distributions",
+          "description": "Master Probability Distributions to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-4",
+              "text": "Watch: Statistics for Data Science - Full University Course",
+              "skill": "Statistics",
+              "topic": "Probability Distributions",
+              "completed": false,
+              "videoId": "xxpc-HPKN28",
+              "videoTitle": "Statistics for Data Science - Full University Course",
+              "videoUrl": "https://www.youtube.com/watch?v=xxpc-HPKN28"
+            },
+            {
+              "id": "task-5",
+              "text": "Hands-on Practice: Build a micro-exercise applying Probability Distributions",
+              "skill": "Statistics",
+              "topic": "Probability Distributions",
+              "completed": false
+            },
+            {
+              "id": "task-6",
+              "text": "Review documentation and solve 2 challenge scenarios in Statistics",
+              "skill": "Statistics",
+              "topic": "Probability Distributions",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 3,
+          "title": "Week 3 — Machine Learning: Model Evaluation & Metrics",
+          "description": "Master Model Evaluation & Metrics to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-7",
+              "text": "Watch: Machine Learning Classification Algorithms Visualized",
+              "skill": "Machine Learning",
+              "topic": "Model Evaluation & Metrics",
+              "completed": false,
+              "videoId": "7eh4d6sabA0",
+              "videoTitle": "Machine Learning Classification Algorithms Visualized",
+              "videoUrl": "https://www.youtube.com/watch?v=7eh4d6sabA0"
+            },
+            {
+              "id": "task-8",
+              "text": "Hands-on Practice: Build a micro-exercise applying Model Evaluation & Metrics",
+              "skill": "Machine Learning",
+              "topic": "Model Evaluation & Metrics",
+              "completed": false
+            },
+            {
+              "id": "task-9",
+              "text": "Review documentation and solve 2 challenge scenarios in Machine Learning",
+              "skill": "Machine Learning",
+              "topic": "Model Evaluation & Metrics",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 4,
+          "title": "Week 4 — Power BI: Power Query & Cleaning",
+          "description": "Master Power Query & Cleaning to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-10",
+              "text": "Watch: Power BI Desktop & Power Query Tutorial for Beginners",
+              "skill": "Power BI",
+              "topic": "Power Query & Cleaning",
+              "completed": false,
+              "videoId": "TmhQCQr_DCA",
+              "videoTitle": "Power BI Desktop & Power Query Tutorial for Beginners",
+              "videoUrl": "https://www.youtube.com/watch?v=TmhQCQr_DCA"
+            },
+            {
+              "id": "task-11",
+              "text": "Hands-on Practice: Build a micro-exercise applying Power Query & Cleaning",
+              "skill": "Power BI",
+              "topic": "Power Query & Cleaning",
+              "completed": false
+            },
+            {
+              "id": "task-12",
+              "text": "Review documentation and solve 2 challenge scenarios in Power BI",
+              "skill": "Power BI",
+              "topic": "Power Query & Cleaning",
+              "completed": false
+            }
+          ]
+        }
+      ],
+      "dailyTasks": [
+        {
+          "dayNumber": 1,
+          "title": "Day 1: Power BI - Introduction to Power BI",
+          "learn": "Power BI Introduction to Power BI",
+          "watch": "Power BI Full Course - Learn Power BI in 4 Hours",
+          "practice": "Implement Introduction to Power BI with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Introduction to Power BI",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        },
+        {
+          "dayNumber": 2,
+          "title": "Day 2: Power BI - Importing data & Data types",
+          "learn": "Power BI Importing data & Data types",
+          "watch": "Power BI Desktop & Power Query Tutorial for Beginners",
+          "practice": "Implement Importing data & Data types with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Importing data & Data types",
+          "status": "Not Started",
+          "videoId": "TmhQCQr_DCA",
+          "videoUrl": "https://www.youtube.com/watch?v=TmhQCQr_DCA"
+        },
+        {
+          "dayNumber": 3,
+          "title": "Day 3: Power BI - Basic visualizations",
+          "learn": "Power BI Basic visualizations",
+          "watch": "DAX & Data Modeling in Power BI - Formulas and Measures",
+          "practice": "Implement Basic visualizations with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Basic visualizations",
+          "status": "Not Started",
+          "videoId": "PQ5lALdFHCU",
+          "videoUrl": "https://www.youtube.com/watch?v=PQ5lALdFHCU"
+        },
+        {
+          "dayNumber": 4,
+          "title": "Day 4: Power BI - Power Query & Cleaning",
+          "learn": "Power BI Power Query & Cleaning",
+          "watch": "Power BI Desktop & Power Query Tutorial for Beginners",
+          "practice": "Implement Power Query & Cleaning with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Power Query & Cleaning",
+          "status": "Not Started",
+          "videoId": "TmhQCQr_DCA",
+          "videoUrl": "https://www.youtube.com/watch?v=TmhQCQr_DCA"
+        },
+        {
+          "dayNumber": 5,
+          "title": "Day 5: Power BI - Data modeling",
+          "learn": "Power BI Data modeling",
+          "watch": "Power BI Full Course - Learn Power BI in 4 Hours",
+          "practice": "Implement Data modeling with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Data modeling",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        },
+        {
+          "dayNumber": 6,
+          "title": "Day 6: Statistics - Probability Distributions",
+          "learn": "Statistics Probability Distributions",
+          "watch": "Hypothesis Testing and p-values Explained Clearly",
+          "practice": "Implement Probability Distributions with a clean code snippet or mini project",
+          "skill": "Statistics",
+          "topic": "Probability Distributions",
+          "status": "Not Started",
+          "videoId": "0zZYBALbZgg",
+          "videoUrl": "https://www.youtube.com/watch?v=0zZYBALbZgg"
+        },
+        {
+          "dayNumber": 7,
+          "title": "Day 7: Statistics - Hypothesis Testing & p-values",
+          "learn": "Statistics Hypothesis Testing & p-values",
+          "watch": "Hypothesis Testing and p-values Explained Clearly",
+          "practice": "Implement Hypothesis Testing & p-values with a clean code snippet or mini project",
+          "skill": "Statistics",
+          "topic": "Hypothesis Testing & p-values",
+          "status": "Not Started",
+          "videoId": "0zZYBALbZgg",
+          "videoUrl": "https://www.youtube.com/watch?v=0zZYBALbZgg"
+        },
+        {
+          "dayNumber": 8,
+          "title": "Day 8: Statistics - Confidence Intervals",
+          "learn": "Statistics Confidence Intervals",
+          "watch": "Hypothesis Testing and p-values Explained Clearly",
+          "practice": "Implement Confidence Intervals with a clean code snippet or mini project",
+          "skill": "Statistics",
+          "topic": "Confidence Intervals",
+          "status": "Not Started",
+          "videoId": "0zZYBALbZgg",
+          "videoUrl": "https://www.youtube.com/watch?v=0zZYBALbZgg"
+        },
+        {
+          "dayNumber": 9,
+          "title": "Day 9: Statistics - A/B Testing Basics",
+          "learn": "Statistics A/B Testing Basics",
+          "watch": "Statistics for Data Science - Full University Course",
+          "practice": "Implement A/B Testing Basics with a clean code snippet or mini project",
+          "skill": "Statistics",
+          "topic": "A/B Testing Basics",
+          "status": "Not Started",
+          "videoId": "xxpc-HPKN28",
+          "videoUrl": "https://www.youtube.com/watch?v=xxpc-HPKN28"
+        },
+        {
+          "dayNumber": 10,
+          "title": "Day 10: Statistics - Descriptive Statistics",
+          "learn": "Statistics Descriptive Statistics",
+          "watch": "Statistics for Data Science - Full University Course",
+          "practice": "Implement Descriptive Statistics with a clean code snippet or mini project",
+          "skill": "Statistics",
+          "topic": "Descriptive Statistics",
+          "status": "Not Started",
+          "videoId": "xxpc-HPKN28",
+          "videoUrl": "https://www.youtube.com/watch?v=xxpc-HPKN28"
+        },
+        {
+          "dayNumber": 11,
+          "title": "Day 11: Machine Learning - Model Evaluation & Metrics",
+          "learn": "Machine Learning Model Evaluation & Metrics",
+          "watch": "Machine Learning Classification Algorithms Visualized",
+          "practice": "Implement Model Evaluation & Metrics with a clean code snippet or mini project",
+          "skill": "Machine Learning",
+          "topic": "Model Evaluation & Metrics",
+          "status": "Not Started",
+          "videoId": "7eh4d6sabA0",
+          "videoUrl": "https://www.youtube.com/watch?v=7eh4d6sabA0"
+        },
+        {
+          "dayNumber": 12,
+          "title": "Day 12: Machine Learning - Scikit-Learn Pipeline",
+          "learn": "Machine Learning Scikit-Learn Pipeline",
+          "watch": "Machine Learning Classification Algorithms Visualized",
+          "practice": "Implement Scikit-Learn Pipeline with a clean code snippet or mini project",
+          "skill": "Machine Learning",
+          "topic": "Scikit-Learn Pipeline",
+          "status": "Not Started",
+          "videoId": "7eh4d6sabA0",
+          "videoUrl": "https://www.youtube.com/watch?v=7eh4d6sabA0"
+        },
+        {
+          "dayNumber": 13,
+          "title": "Day 13: Machine Learning - Feature Engineering & Cross Validation",
+          "learn": "Machine Learning Feature Engineering & Cross Validation",
+          "watch": "Machine Learning for Everybody - Full Course",
+          "practice": "Implement Feature Engineering & Cross Validation with a clean code snippet or mini project",
+          "skill": "Machine Learning",
+          "topic": "Feature Engineering & Cross Validation",
+          "status": "Not Started",
+          "videoId": "i_LwzRVP7bg",
+          "videoUrl": "https://www.youtube.com/watch?v=i_LwzRVP7bg"
+        },
+        {
+          "dayNumber": 14,
+          "title": "Day 14: Machine Learning - Supervised Learning (Regression, Classification)",
+          "learn": "Machine Learning Supervised Learning (Regression, Classification)",
+          "watch": "Machine Learning for Everybody - Full Course",
+          "practice": "Implement Supervised Learning (Regression, Classification) with a clean code snippet or mini project",
+          "skill": "Machine Learning",
+          "topic": "Supervised Learning (Regression, Classification)",
+          "status": "Not Started",
+          "videoId": "i_LwzRVP7bg",
+          "videoUrl": "https://www.youtube.com/watch?v=i_LwzRVP7bg"
+        },
+        {
+          "dayNumber": 15,
+          "title": "Day 15: Machine Learning - Unsupervised Learning (K-Means, PCA)",
+          "learn": "Machine Learning Unsupervised Learning (K-Means, PCA)",
+          "watch": "Machine Learning for Everybody - Full Course",
+          "practice": "Implement Unsupervised Learning (K-Means, PCA) with a clean code snippet or mini project",
+          "skill": "Machine Learning",
+          "topic": "Unsupervised Learning (K-Means, PCA)",
+          "status": "Not Started",
+          "videoId": "i_LwzRVP7bg",
+          "videoUrl": "https://www.youtube.com/watch?v=i_LwzRVP7bg"
+        },
+        {
+          "dayNumber": 16,
+          "title": "Day 16: Power BI - Power Query & Cleaning",
+          "learn": "Power BI Power Query & Cleaning",
+          "watch": "Power BI Desktop & Power Query Tutorial for Beginners",
+          "practice": "Implement Power Query & Cleaning with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Power Query & Cleaning",
+          "status": "Not Started",
+          "videoId": "TmhQCQr_DCA",
+          "videoUrl": "https://www.youtube.com/watch?v=TmhQCQr_DCA"
+        },
+        {
+          "dayNumber": 17,
+          "title": "Day 17: Power BI - Data modeling",
+          "learn": "Power BI Data modeling",
+          "watch": "Power BI Full Course - Learn Power BI in 4 Hours",
+          "practice": "Implement Data modeling with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Data modeling",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        },
+        {
+          "dayNumber": 18,
+          "title": "Day 18: Power BI - DAX (Data Analysis Expressions)",
+          "learn": "Power BI DAX (Data Analysis Expressions)",
+          "watch": "DAX & Data Modeling in Power BI - Formulas and Measures",
+          "practice": "Implement DAX (Data Analysis Expressions) with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "DAX (Data Analysis Expressions)",
+          "status": "Not Started",
+          "videoId": "PQ5lALdFHCU",
+          "videoUrl": "https://www.youtube.com/watch?v=PQ5lALdFHCU"
+        },
+        {
+          "dayNumber": 19,
+          "title": "Day 19: Power BI - Interactive Dashboards",
+          "learn": "Power BI Interactive Dashboards",
+          "watch": "Build an Interactive Executive Sales Dashboard in Power BI",
+          "practice": "Implement Interactive Dashboards with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Interactive Dashboards",
+          "status": "Not Started",
+          "videoId": "VaOhNqNtGGE",
+          "videoUrl": "https://www.youtube.com/watch?v=VaOhNqNtGGE"
+        },
+        {
+          "dayNumber": 20,
+          "title": "Day 20: Power BI - Introduction to Power BI",
+          "learn": "Power BI Introduction to Power BI",
+          "watch": "Power BI Full Course - Learn Power BI in 4 Hours",
+          "practice": "Implement Introduction to Power BI with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Introduction to Power BI",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        }
+      ],
+      "progress": 0,
+      "createdAt": "2026-09-25T08:24:49.906Z",
+      "updatedAt": "2026-09-29T08:13:08.015Z"
+    },
+    {
+      "_id": "6ab63266a7d27039c4d1099a",
+      "userId": "6ab62cfff0cb62c73575cae9",
+      "targetJob": "Data Analyst",
+      "targetJobId": "6ab62cfff0cb62c73575cac1",
+      "missingSkills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI",
+        "Statistics",
+        "Machine Learning"
+      ],
+      "timeframe": "1 Month",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "title": "Week 1 — Python: Syntax & Basics",
+          "description": "Master Syntax & Basics to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-1",
+              "text": "Watch: Python Tutorial for Beginners - Full Course [2026]",
+              "skill": "Python",
+              "topic": "Syntax & Basics",
+              "completed": false,
+              "videoId": "_uQrJ0TkZlc",
+              "videoTitle": "Python Tutorial for Beginners - Full Course [2026]",
+              "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+            },
+            {
+              "id": "task-2",
+              "text": "Hands-on Practice: Build a micro-exercise applying Syntax & Basics",
+              "skill": "Python",
+              "topic": "Syntax & Basics",
+              "completed": false
+            },
+            {
+              "id": "task-3",
+              "text": "Review documentation and solve 2 challenge scenarios in Python",
+              "skill": "Python",
+              "topic": "Syntax & Basics",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 2,
+          "title": "Week 2 — SQL: SELECT and WHERE",
+          "description": "Master SELECT and WHERE to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-4",
+              "text": "Watch: SQL SELECT and WHERE Clause Masterclass",
+              "skill": "SQL",
+              "topic": "SELECT and WHERE",
+              "completed": false,
+              "videoId": "7S_tz1z_5bA",
+              "videoTitle": "SQL SELECT and WHERE Clause Masterclass",
+              "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+            },
+            {
+              "id": "task-5",
+              "text": "Hands-on Practice: Build a micro-exercise applying SELECT and WHERE",
+              "skill": "SQL",
+              "topic": "SELECT and WHERE",
+              "completed": false
+            },
+            {
+              "id": "task-6",
+              "text": "Review documentation and solve 2 challenge scenarios in SQL",
+              "skill": "SQL",
+              "topic": "SELECT and WHERE",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 3,
+          "title": "Week 3 — Pandas: Handling Missing Values",
+          "description": "Master Handling Missing Values to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-7",
+              "text": "Watch: Pandas Handling Missing Values Video Tutorial",
+              "skill": "Pandas",
+              "topic": "Handling Missing Values",
+              "completed": false,
+              "videoId": null,
+              "videoTitle": null,
+              "videoUrl": null
+            },
+            {
+              "id": "task-8",
+              "text": "Hands-on Practice: Build a micro-exercise applying Handling Missing Values",
+              "skill": "Pandas",
+              "topic": "Handling Missing Values",
+              "completed": false
+            },
+            {
+              "id": "task-9",
+              "text": "Review documentation and solve 2 challenge scenarios in Pandas",
+              "skill": "Pandas",
+              "topic": "Handling Missing Values",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 4,
+          "title": "Week 4 — Power BI: Power Query & Cleaning",
+          "description": "Master Power Query & Cleaning to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-10",
+              "text": "Watch: Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+              "skill": "Power BI",
+              "topic": "Power Query & Cleaning",
+              "completed": false,
+              "videoId": "AGrl-H87pRU",
+              "videoTitle": "Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+              "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+            },
+            {
+              "id": "task-11",
+              "text": "Hands-on Practice: Build a micro-exercise applying Power Query & Cleaning",
+              "skill": "Power BI",
+              "topic": "Power Query & Cleaning",
+              "completed": false
+            },
+            {
+              "id": "task-12",
+              "text": "Review documentation and solve 2 challenge scenarios in Power BI",
+              "skill": "Power BI",
+              "topic": "Power Query & Cleaning",
+              "completed": false
+            }
+          ]
+        }
+      ],
+      "dailyTasks": [
+        {
+          "dayNumber": 1,
+          "title": "Day 1: Python - Syntax & Basics",
+          "learn": "Python Syntax & Basics",
+          "watch": "Python Tutorial for Beginners - Full Course [2026]",
+          "practice": "Implement Syntax & Basics with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "Syntax & Basics",
+          "status": "Not Started",
+          "videoId": "_uQrJ0TkZlc",
+          "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+        },
+        {
+          "dayNumber": 2,
+          "title": "Day 2: Python - Data Structures (Lists, Dicts)",
+          "learn": "Python Data Structures (Lists, Dicts)",
+          "watch": "Python Tutorial for Beginners - Full Course [2026]",
+          "practice": "Implement Data Structures (Lists, Dicts) with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "Data Structures (Lists, Dicts)",
+          "status": "Not Started",
+          "videoId": "_uQrJ0TkZlc",
+          "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+        },
+        {
+          "dayNumber": 3,
+          "title": "Day 3: Python - Functions & Modules",
+          "learn": "Python Functions & Modules",
+          "watch": "Python Tutorial for Beginners - Full Course [2026]",
+          "practice": "Implement Functions & Modules with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "Functions & Modules",
+          "status": "Not Started",
+          "videoId": "_uQrJ0TkZlc",
+          "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+        },
+        {
+          "dayNumber": 4,
+          "title": "Day 4: Python - OOP in Python",
+          "learn": "Python OOP in Python",
+          "watch": "Python Tutorial for Beginners - Full Course [2026]",
+          "practice": "Implement OOP in Python with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "OOP in Python",
+          "status": "Not Started",
+          "videoId": "_uQrJ0TkZlc",
+          "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+        },
+        {
+          "dayNumber": 5,
+          "title": "Day 5: Python - File I/O & Exception Handling",
+          "learn": "Python File I/O & Exception Handling",
+          "watch": "Python Tutorial for Beginners - Full Course [2026]",
+          "practice": "Implement File I/O & Exception Handling with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "File I/O & Exception Handling",
+          "status": "Not Started",
+          "videoId": "_uQrJ0TkZlc",
+          "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+        },
+        {
+          "dayNumber": 6,
+          "title": "Day 6: SQL - SELECT and WHERE",
+          "learn": "SQL SELECT and WHERE",
+          "watch": "SQL SELECT and WHERE Clause Masterclass",
+          "practice": "Implement SELECT and WHERE with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "SELECT and WHERE",
+          "status": "Not Started",
+          "videoId": "7S_tz1z_5bA",
+          "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+        },
+        {
+          "dayNumber": 7,
+          "title": "Day 7: SQL - GROUP BY and Aggregations",
+          "learn": "SQL GROUP BY and Aggregations",
+          "watch": "SQL SELECT and WHERE Clause Masterclass",
+          "practice": "Implement GROUP BY and Aggregations with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "GROUP BY and Aggregations",
+          "status": "Not Started",
+          "videoId": "7S_tz1z_5bA",
+          "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+        },
+        {
+          "dayNumber": 8,
+          "title": "Day 8: SQL - JOIN (Inner, Left, Right)",
+          "learn": "SQL JOIN (Inner, Left, Right)",
+          "watch": "SQL SELECT and WHERE Clause Masterclass",
+          "practice": "Implement JOIN (Inner, Left, Right) with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "JOIN (Inner, Left, Right)",
+          "status": "Not Started",
+          "videoId": "7S_tz1z_5bA",
+          "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+        },
+        {
+          "dayNumber": 9,
+          "title": "Day 9: SQL - Subqueries",
+          "learn": "SQL Subqueries",
+          "watch": "SQL SELECT and WHERE Clause Masterclass",
+          "practice": "Implement Subqueries with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "Subqueries",
+          "status": "Not Started",
+          "videoId": "7S_tz1z_5bA",
+          "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+        },
+        {
+          "dayNumber": 10,
+          "title": "Day 10: SQL - CTE (Common Table Expressions)",
+          "learn": "SQL CTE (Common Table Expressions)",
+          "watch": "SQL SELECT and WHERE Clause Masterclass",
+          "practice": "Implement CTE (Common Table Expressions) with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "CTE (Common Table Expressions)",
+          "status": "Not Started",
+          "videoId": "7S_tz1z_5bA",
+          "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+        },
+        {
+          "dayNumber": 11,
+          "title": "Day 11: Pandas - Handling Missing Values",
+          "learn": "Pandas Handling Missing Values",
+          "watch": "Pandas Video Walkthrough",
+          "practice": "Implement Handling Missing Values with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "Handling Missing Values",
+          "status": "Not Started",
+          "videoId": null,
+          "videoUrl": null
+        },
+        {
+          "dayNumber": 12,
+          "title": "Day 12: Pandas - Grouping & Aggregations",
+          "learn": "Pandas Grouping & Aggregations",
+          "watch": "Pandas Video Walkthrough",
+          "practice": "Implement Grouping & Aggregations with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "Grouping & Aggregations",
+          "status": "Not Started",
+          "videoId": null,
+          "videoUrl": null
+        },
+        {
+          "dayNumber": 13,
+          "title": "Day 13: Pandas - Merging & Joining DataFrames",
+          "learn": "Pandas Merging & Joining DataFrames",
+          "watch": "Pandas Video Walkthrough",
+          "practice": "Implement Merging & Joining DataFrames with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "Merging & Joining DataFrames",
+          "status": "Not Started",
+          "videoId": null,
+          "videoUrl": null
+        },
+        {
+          "dayNumber": 14,
+          "title": "Day 14: Pandas - DataFrames & Series",
+          "learn": "Pandas DataFrames & Series",
+          "watch": "Pandas Video Walkthrough",
+          "practice": "Implement DataFrames & Series with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "DataFrames & Series",
+          "status": "Not Started",
+          "videoId": null,
+          "videoUrl": null
+        },
+        {
+          "dayNumber": 15,
+          "title": "Day 15: Pandas - Data Indexing & Filtering",
+          "learn": "Pandas Data Indexing & Filtering",
+          "watch": "Pandas Video Walkthrough",
+          "practice": "Implement Data Indexing & Filtering with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "Data Indexing & Filtering",
+          "status": "Not Started",
+          "videoId": null,
+          "videoUrl": null
+        },
+        {
+          "dayNumber": 16,
+          "title": "Day 16: Power BI - Power Query & Cleaning",
+          "learn": "Power BI Power Query & Cleaning",
+          "watch": "Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+          "practice": "Implement Power Query & Cleaning with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Power Query & Cleaning",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        },
+        {
+          "dayNumber": 17,
+          "title": "Day 17: Power BI - Data modeling",
+          "learn": "Power BI Data modeling",
+          "watch": "Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+          "practice": "Implement Data modeling with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Data modeling",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        },
+        {
+          "dayNumber": 18,
+          "title": "Day 18: Power BI - DAX (Data Analysis Expressions)",
+          "learn": "Power BI DAX (Data Analysis Expressions)",
+          "watch": "Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+          "practice": "Implement DAX (Data Analysis Expressions) with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "DAX (Data Analysis Expressions)",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        },
+        {
+          "dayNumber": 19,
+          "title": "Day 19: Power BI - Interactive Dashboards",
+          "learn": "Power BI Interactive Dashboards",
+          "watch": "Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+          "practice": "Implement Interactive Dashboards with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Interactive Dashboards",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        },
+        {
+          "dayNumber": 20,
+          "title": "Day 20: Power BI - Introduction to Power BI",
+          "learn": "Power BI Introduction to Power BI",
+          "watch": "Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+          "practice": "Implement Introduction to Power BI with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Introduction to Power BI",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        }
+      ],
+      "progress": 0,
+      "createdAt": "2026-09-25T08:35:50.094Z",
+      "updatedAt": "2026-09-25T08:37:20.998Z"
+    },
+    {
+      "_id": "6ab63371a7d27039c4d109a3",
+      "userId": "6ab63371a7d27039c4d109a2",
+      "targetJob": "Data Analyst",
+      "targetJobId": "6ab62cfff0cb62c73575cac1",
+      "missingSkills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI",
+        "Statistics",
+        "Machine Learning"
+      ],
+      "timeframe": "1 Month",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "title": "Week 1 — Python: Syntax & Basics",
+          "description": "Master Syntax & Basics to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-1",
+              "text": "Watch: Python Tutorial for Beginners - Full Course [2026]",
+              "skill": "Python",
+              "topic": "Syntax & Basics",
+              "completed": false,
+              "videoId": "_uQrJ0TkZlc",
+              "videoTitle": "Python Tutorial for Beginners - Full Course [2026]",
+              "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+            },
+            {
+              "id": "task-2",
+              "text": "Hands-on Practice: Build a micro-exercise applying Syntax & Basics",
+              "skill": "Python",
+              "topic": "Syntax & Basics",
+              "completed": false
+            },
+            {
+              "id": "task-3",
+              "text": "Review documentation and solve 2 challenge scenarios in Python",
+              "skill": "Python",
+              "topic": "Syntax & Basics",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 2,
+          "title": "Week 2 — SQL: SELECT and WHERE",
+          "description": "Master SELECT and WHERE to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-4",
+              "text": "Watch: SQL SELECT and WHERE Clause Masterclass",
+              "skill": "SQL",
+              "topic": "SELECT and WHERE",
+              "completed": false,
+              "videoId": "7S_tz1z_5bA",
+              "videoTitle": "SQL SELECT and WHERE Clause Masterclass",
+              "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+            },
+            {
+              "id": "task-5",
+              "text": "Hands-on Practice: Build a micro-exercise applying SELECT and WHERE",
+              "skill": "SQL",
+              "topic": "SELECT and WHERE",
+              "completed": false
+            },
+            {
+              "id": "task-6",
+              "text": "Review documentation and solve 2 challenge scenarios in SQL",
+              "skill": "SQL",
+              "topic": "SELECT and WHERE",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 3,
+          "title": "Week 3 — Pandas: Handling Missing Values",
+          "description": "Master Handling Missing Values to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-7",
+              "text": "Watch: Pandas Handling Missing Values Video Tutorial",
+              "skill": "Pandas",
+              "topic": "Handling Missing Values",
+              "completed": false,
+              "videoId": null,
+              "videoTitle": null,
+              "videoUrl": null
+            },
+            {
+              "id": "task-8",
+              "text": "Hands-on Practice: Build a micro-exercise applying Handling Missing Values",
+              "skill": "Pandas",
+              "topic": "Handling Missing Values",
+              "completed": false
+            },
+            {
+              "id": "task-9",
+              "text": "Review documentation and solve 2 challenge scenarios in Pandas",
+              "skill": "Pandas",
+              "topic": "Handling Missing Values",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 4,
+          "title": "Week 4 — Power BI: Power Query & Cleaning",
+          "description": "Master Power Query & Cleaning to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-10",
+              "text": "Watch: Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+              "skill": "Power BI",
+              "topic": "Power Query & Cleaning",
+              "completed": false,
+              "videoId": "AGrl-H87pRU",
+              "videoTitle": "Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+              "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+            },
+            {
+              "id": "task-11",
+              "text": "Hands-on Practice: Build a micro-exercise applying Power Query & Cleaning",
+              "skill": "Power BI",
+              "topic": "Power Query & Cleaning",
+              "completed": false
+            },
+            {
+              "id": "task-12",
+              "text": "Review documentation and solve 2 challenge scenarios in Power BI",
+              "skill": "Power BI",
+              "topic": "Power Query & Cleaning",
+              "completed": false
+            }
+          ]
+        }
+      ],
+      "dailyTasks": [
+        {
+          "dayNumber": 1,
+          "title": "Day 1: Python - Syntax & Basics",
+          "learn": "Python Syntax & Basics",
+          "watch": "Python Tutorial for Beginners - Full Course [2026]",
+          "practice": "Implement Syntax & Basics with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "Syntax & Basics",
+          "status": "Not Started",
+          "videoId": "_uQrJ0TkZlc",
+          "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+        },
+        {
+          "dayNumber": 2,
+          "title": "Day 2: Python - Data Structures (Lists, Dicts)",
+          "learn": "Python Data Structures (Lists, Dicts)",
+          "watch": "Python Tutorial for Beginners - Full Course [2026]",
+          "practice": "Implement Data Structures (Lists, Dicts) with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "Data Structures (Lists, Dicts)",
+          "status": "Not Started",
+          "videoId": "_uQrJ0TkZlc",
+          "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+        },
+        {
+          "dayNumber": 3,
+          "title": "Day 3: Python - Functions & Modules",
+          "learn": "Python Functions & Modules",
+          "watch": "Python Tutorial for Beginners - Full Course [2026]",
+          "practice": "Implement Functions & Modules with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "Functions & Modules",
+          "status": "Not Started",
+          "videoId": "_uQrJ0TkZlc",
+          "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+        },
+        {
+          "dayNumber": 4,
+          "title": "Day 4: Python - OOP in Python",
+          "learn": "Python OOP in Python",
+          "watch": "Python Tutorial for Beginners - Full Course [2026]",
+          "practice": "Implement OOP in Python with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "OOP in Python",
+          "status": "Not Started",
+          "videoId": "_uQrJ0TkZlc",
+          "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+        },
+        {
+          "dayNumber": 5,
+          "title": "Day 5: Python - File I/O & Exception Handling",
+          "learn": "Python File I/O & Exception Handling",
+          "watch": "Python Tutorial for Beginners - Full Course [2026]",
+          "practice": "Implement File I/O & Exception Handling with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "File I/O & Exception Handling",
+          "status": "Not Started",
+          "videoId": "_uQrJ0TkZlc",
+          "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+        },
+        {
+          "dayNumber": 6,
+          "title": "Day 6: SQL - SELECT and WHERE",
+          "learn": "SQL SELECT and WHERE",
+          "watch": "SQL SELECT and WHERE Clause Masterclass",
+          "practice": "Implement SELECT and WHERE with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "SELECT and WHERE",
+          "status": "Not Started",
+          "videoId": "7S_tz1z_5bA",
+          "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+        },
+        {
+          "dayNumber": 7,
+          "title": "Day 7: SQL - GROUP BY and Aggregations",
+          "learn": "SQL GROUP BY and Aggregations",
+          "watch": "SQL SELECT and WHERE Clause Masterclass",
+          "practice": "Implement GROUP BY and Aggregations with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "GROUP BY and Aggregations",
+          "status": "Not Started",
+          "videoId": "7S_tz1z_5bA",
+          "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+        },
+        {
+          "dayNumber": 8,
+          "title": "Day 8: SQL - JOIN (Inner, Left, Right)",
+          "learn": "SQL JOIN (Inner, Left, Right)",
+          "watch": "SQL SELECT and WHERE Clause Masterclass",
+          "practice": "Implement JOIN (Inner, Left, Right) with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "JOIN (Inner, Left, Right)",
+          "status": "Not Started",
+          "videoId": "7S_tz1z_5bA",
+          "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+        },
+        {
+          "dayNumber": 9,
+          "title": "Day 9: SQL - Subqueries",
+          "learn": "SQL Subqueries",
+          "watch": "SQL SELECT and WHERE Clause Masterclass",
+          "practice": "Implement Subqueries with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "Subqueries",
+          "status": "Not Started",
+          "videoId": "7S_tz1z_5bA",
+          "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+        },
+        {
+          "dayNumber": 10,
+          "title": "Day 10: SQL - CTE (Common Table Expressions)",
+          "learn": "SQL CTE (Common Table Expressions)",
+          "watch": "SQL SELECT and WHERE Clause Masterclass",
+          "practice": "Implement CTE (Common Table Expressions) with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "CTE (Common Table Expressions)",
+          "status": "Not Started",
+          "videoId": "7S_tz1z_5bA",
+          "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+        },
+        {
+          "dayNumber": 11,
+          "title": "Day 11: Pandas - Handling Missing Values",
+          "learn": "Pandas Handling Missing Values",
+          "watch": "Pandas Video Walkthrough",
+          "practice": "Implement Handling Missing Values with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "Handling Missing Values",
+          "status": "Not Started",
+          "videoId": null,
+          "videoUrl": null
+        },
+        {
+          "dayNumber": 12,
+          "title": "Day 12: Pandas - Grouping & Aggregations",
+          "learn": "Pandas Grouping & Aggregations",
+          "watch": "Pandas Video Walkthrough",
+          "practice": "Implement Grouping & Aggregations with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "Grouping & Aggregations",
+          "status": "Not Started",
+          "videoId": null,
+          "videoUrl": null
+        },
+        {
+          "dayNumber": 13,
+          "title": "Day 13: Pandas - Merging & Joining DataFrames",
+          "learn": "Pandas Merging & Joining DataFrames",
+          "watch": "Pandas Video Walkthrough",
+          "practice": "Implement Merging & Joining DataFrames with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "Merging & Joining DataFrames",
+          "status": "Not Started",
+          "videoId": null,
+          "videoUrl": null
+        },
+        {
+          "dayNumber": 14,
+          "title": "Day 14: Pandas - DataFrames & Series",
+          "learn": "Pandas DataFrames & Series",
+          "watch": "Pandas Video Walkthrough",
+          "practice": "Implement DataFrames & Series with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "DataFrames & Series",
+          "status": "Not Started",
+          "videoId": null,
+          "videoUrl": null
+        },
+        {
+          "dayNumber": 15,
+          "title": "Day 15: Pandas - Data Indexing & Filtering",
+          "learn": "Pandas Data Indexing & Filtering",
+          "watch": "Pandas Video Walkthrough",
+          "practice": "Implement Data Indexing & Filtering with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "Data Indexing & Filtering",
+          "status": "Not Started",
+          "videoId": null,
+          "videoUrl": null
+        },
+        {
+          "dayNumber": 16,
+          "title": "Day 16: Power BI - Power Query & Cleaning",
+          "learn": "Power BI Power Query & Cleaning",
+          "watch": "Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+          "practice": "Implement Power Query & Cleaning with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Power Query & Cleaning",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        },
+        {
+          "dayNumber": 17,
+          "title": "Day 17: Power BI - Data modeling",
+          "learn": "Power BI Data modeling",
+          "watch": "Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+          "practice": "Implement Data modeling with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Data modeling",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        },
+        {
+          "dayNumber": 18,
+          "title": "Day 18: Power BI - DAX (Data Analysis Expressions)",
+          "learn": "Power BI DAX (Data Analysis Expressions)",
+          "watch": "Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+          "practice": "Implement DAX (Data Analysis Expressions) with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "DAX (Data Analysis Expressions)",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        },
+        {
+          "dayNumber": 19,
+          "title": "Day 19: Power BI - Interactive Dashboards",
+          "learn": "Power BI Interactive Dashboards",
+          "watch": "Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+          "practice": "Implement Interactive Dashboards with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Interactive Dashboards",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        },
+        {
+          "dayNumber": 20,
+          "title": "Day 20: Power BI - Introduction to Power BI",
+          "learn": "Power BI Introduction to Power BI",
+          "watch": "Power BI Full Course 2026 - Learn Power BI in 4 Hours",
+          "practice": "Implement Introduction to Power BI with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Introduction to Power BI",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        }
+      ],
+      "progress": 0,
+      "createdAt": "2026-09-25T08:40:17.388Z"
+    },
+    {
+      "_id": "6ab654da88cb909917b4807d",
+      "userId": "6ab654da88cb909917b4807c",
+      "targetJob": "Data Analyst",
+      "targetJobId": "6ab62cfff0cb62c73575cac1",
+      "missingSkills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Power BI",
+        "Statistics",
+        "Machine Learning"
+      ],
+      "timeframe": "1 Month",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "title": "Week 1 — Python: Syntax & Basics",
+          "description": "Master Syntax & Basics to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-1",
+              "text": "Watch: Python Tutorial for Beginners - Full Course",
+              "skill": "Python",
+              "topic": "Syntax & Basics",
+              "completed": false,
+              "videoId": "_uQrJ0TkZlc",
+              "videoTitle": "Python Tutorial for Beginners - Full Course",
+              "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+            },
+            {
+              "id": "task-2",
+              "text": "Hands-on Practice: Build a micro-exercise applying Syntax & Basics",
+              "skill": "Python",
+              "topic": "Syntax & Basics",
+              "completed": false
+            },
+            {
+              "id": "task-3",
+              "text": "Review documentation and solve 2 challenge scenarios in Python",
+              "skill": "Python",
+              "topic": "Syntax & Basics",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 2,
+          "title": "Week 2 — SQL: SELECT and WHERE",
+          "description": "Master SELECT and WHERE to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-4",
+              "text": "Watch: SQL SELECT and WHERE Clause Masterclass",
+              "skill": "SQL",
+              "topic": "SELECT and WHERE",
+              "completed": false,
+              "videoId": "7S_tz1z_5bA",
+              "videoTitle": "SQL SELECT and WHERE Clause Masterclass",
+              "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+            },
+            {
+              "id": "task-5",
+              "text": "Hands-on Practice: Build a micro-exercise applying SELECT and WHERE",
+              "skill": "SQL",
+              "topic": "SELECT and WHERE",
+              "completed": false
+            },
+            {
+              "id": "task-6",
+              "text": "Review documentation and solve 2 challenge scenarios in SQL",
+              "skill": "SQL",
+              "topic": "SELECT and WHERE",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 3,
+          "title": "Week 3 — Pandas: Handling Missing Values",
+          "description": "Master Handling Missing Values to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-7",
+              "text": "Watch: Pandas Data Analysis Tutorial - Full Course for Beginners",
+              "skill": "Pandas",
+              "topic": "Handling Missing Values",
+              "completed": false,
+              "videoId": "vmEHCJofslg",
+              "videoTitle": "Pandas Data Analysis Tutorial - Full Course for Beginners",
+              "videoUrl": "https://www.youtube.com/watch?v=vmEHCJofslg"
+            },
+            {
+              "id": "task-8",
+              "text": "Hands-on Practice: Build a micro-exercise applying Handling Missing Values",
+              "skill": "Pandas",
+              "topic": "Handling Missing Values",
+              "completed": false
+            },
+            {
+              "id": "task-9",
+              "text": "Review documentation and solve 2 challenge scenarios in Pandas",
+              "skill": "Pandas",
+              "topic": "Handling Missing Values",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 4,
+          "title": "Week 4 — Power BI: Power Query & Cleaning",
+          "description": "Master Power Query & Cleaning to bridge your skill gap for Data Analyst.",
+          "tasks": [
+            {
+              "id": "task-10",
+              "text": "Watch: Power BI Desktop & Power Query Tutorial for Beginners",
+              "skill": "Power BI",
+              "topic": "Power Query & Cleaning",
+              "completed": false,
+              "videoId": "TmhQCQr_DCA",
+              "videoTitle": "Power BI Desktop & Power Query Tutorial for Beginners",
+              "videoUrl": "https://www.youtube.com/watch?v=TmhQCQr_DCA"
+            },
+            {
+              "id": "task-11",
+              "text": "Hands-on Practice: Build a micro-exercise applying Power Query & Cleaning",
+              "skill": "Power BI",
+              "topic": "Power Query & Cleaning",
+              "completed": false
+            },
+            {
+              "id": "task-12",
+              "text": "Review documentation and solve 2 challenge scenarios in Power BI",
+              "skill": "Power BI",
+              "topic": "Power Query & Cleaning",
+              "completed": false
+            }
+          ]
+        }
+      ],
+      "dailyTasks": [
+        {
+          "dayNumber": 1,
+          "title": "Day 1: Python - Syntax & Basics",
+          "learn": "Python Syntax & Basics",
+          "watch": "Python Tutorial for Beginners - Full Course",
+          "practice": "Implement Syntax & Basics with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "Syntax & Basics",
+          "status": "Not Started",
+          "videoId": "_uQrJ0TkZlc",
+          "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+        },
+        {
+          "dayNumber": 2,
+          "title": "Day 2: Python - Data Structures (Lists, Dicts)",
+          "learn": "Python Data Structures (Lists, Dicts)",
+          "watch": "Python Functions & Modules Tutorial",
+          "practice": "Implement Data Structures (Lists, Dicts) with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "Data Structures (Lists, Dicts)",
+          "status": "Not Started",
+          "videoId": "rfscVS0vtbw",
+          "videoUrl": "https://www.youtube.com/watch?v=rfscVS0vtbw"
+        },
+        {
+          "dayNumber": 3,
+          "title": "Day 3: Python - Functions & Modules",
+          "learn": "Python Functions & Modules",
+          "watch": "Python Functions & Modules Tutorial",
+          "practice": "Implement Functions & Modules with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "Functions & Modules",
+          "status": "Not Started",
+          "videoId": "rfscVS0vtbw",
+          "videoUrl": "https://www.youtube.com/watch?v=rfscVS0vtbw"
+        },
+        {
+          "dayNumber": 4,
+          "title": "Day 4: Python - OOP in Python",
+          "learn": "Python OOP in Python",
+          "watch": "Python Functions & Modules Tutorial",
+          "practice": "Implement OOP in Python with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "OOP in Python",
+          "status": "Not Started",
+          "videoId": "rfscVS0vtbw",
+          "videoUrl": "https://www.youtube.com/watch?v=rfscVS0vtbw"
+        },
+        {
+          "dayNumber": 5,
+          "title": "Day 5: Python - File I/O & Exception Handling",
+          "learn": "Python File I/O & Exception Handling",
+          "watch": "Python Tutorial for Beginners - Full Course",
+          "practice": "Implement File I/O & Exception Handling with a clean code snippet or mini project",
+          "skill": "Python",
+          "topic": "File I/O & Exception Handling",
+          "status": "Not Started",
+          "videoId": "_uQrJ0TkZlc",
+          "videoUrl": "https://www.youtube.com/watch?v=_uQrJ0TkZlc"
+        },
+        {
+          "dayNumber": 6,
+          "title": "Day 6: SQL - SELECT and WHERE",
+          "learn": "SQL SELECT and WHERE",
+          "watch": "SQL SELECT and WHERE Clause Masterclass",
+          "practice": "Implement SELECT and WHERE with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "SELECT and WHERE",
+          "status": "Not Started",
+          "videoId": "7S_tz1z_5bA",
+          "videoUrl": "https://www.youtube.com/watch?v=7S_tz1z_5bA"
+        },
+        {
+          "dayNumber": 7,
+          "title": "Day 7: SQL - GROUP BY and Aggregations",
+          "learn": "SQL GROUP BY and Aggregations",
+          "watch": "SQL GROUP BY and HAVING Clause Explained",
+          "practice": "Implement GROUP BY and Aggregations with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "GROUP BY and Aggregations",
+          "status": "Not Started",
+          "videoId": "LXwfzIRD-Ds",
+          "videoUrl": "https://www.youtube.com/watch?v=LXwfzIRD-Ds"
+        },
+        {
+          "dayNumber": 8,
+          "title": "Day 8: SQL - JOIN (Inner, Left, Right)",
+          "learn": "SQL JOIN (Inner, Left, Right)",
+          "watch": "SQL JOINs Tutorial - Inner, Left, Right, Full Outer Joins",
+          "practice": "Implement JOIN (Inner, Left, Right) with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "JOIN (Inner, Left, Right)",
+          "status": "Not Started",
+          "videoId": "9yeOJ0ZMUYw",
+          "videoUrl": "https://www.youtube.com/watch?v=9yeOJ0ZMUYw"
+        },
+        {
+          "dayNumber": 9,
+          "title": "Day 9: SQL - Subqueries",
+          "learn": "SQL Subqueries",
+          "watch": "SQL Subqueries Tutorial - Nested & Correlated Queries",
+          "practice": "Implement Subqueries with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "Subqueries",
+          "status": "Not Started",
+          "videoId": "nJIEIzF7tDw",
+          "videoUrl": "https://www.youtube.com/watch?v=nJIEIzF7tDw"
+        },
+        {
+          "dayNumber": 10,
+          "title": "Day 10: SQL - CTE (Common Table Expressions)",
+          "learn": "SQL CTE (Common Table Expressions)",
+          "watch": "SQL CTE (Common Table Expressions) Tutorial",
+          "practice": "Implement CTE (Common Table Expressions) with a clean code snippet or mini project",
+          "skill": "SQL",
+          "topic": "CTE (Common Table Expressions)",
+          "status": "Not Started",
+          "videoId": "QNfnuK-1YYY",
+          "videoUrl": "https://www.youtube.com/watch?v=QNfnuK-1YYY"
+        },
+        {
+          "dayNumber": 11,
+          "title": "Day 11: Pandas - Handling Missing Values",
+          "learn": "Pandas Handling Missing Values",
+          "watch": "Pandas Data Analysis Tutorial - Full Course for Beginners",
+          "practice": "Implement Handling Missing Values with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "Handling Missing Values",
+          "status": "Not Started",
+          "videoId": "vmEHCJofslg",
+          "videoUrl": "https://www.youtube.com/watch?v=vmEHCJofslg"
+        },
+        {
+          "dayNumber": 12,
+          "title": "Day 12: Pandas - Grouping & Aggregations",
+          "learn": "Pandas Grouping & Aggregations",
+          "watch": "Pandas Data Analysis Tutorial - Full Course for Beginners",
+          "practice": "Implement Grouping & Aggregations with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "Grouping & Aggregations",
+          "status": "Not Started",
+          "videoId": "vmEHCJofslg",
+          "videoUrl": "https://www.youtube.com/watch?v=vmEHCJofslg"
+        },
+        {
+          "dayNumber": 13,
+          "title": "Day 13: Pandas - Merging & Joining DataFrames",
+          "learn": "Pandas Merging & Joining DataFrames",
+          "watch": "Pandas Data Analysis Tutorial - Full Course for Beginners",
+          "practice": "Implement Merging & Joining DataFrames with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "Merging & Joining DataFrames",
+          "status": "Not Started",
+          "videoId": "vmEHCJofslg",
+          "videoUrl": "https://www.youtube.com/watch?v=vmEHCJofslg"
+        },
+        {
+          "dayNumber": 14,
+          "title": "Day 14: Pandas - DataFrames & Series",
+          "learn": "Pandas DataFrames & Series",
+          "watch": "Pandas Data Analysis Tutorial - Full Course for Beginners",
+          "practice": "Implement DataFrames & Series with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "DataFrames & Series",
+          "status": "Not Started",
+          "videoId": "vmEHCJofslg",
+          "videoUrl": "https://www.youtube.com/watch?v=vmEHCJofslg"
+        },
+        {
+          "dayNumber": 15,
+          "title": "Day 15: Pandas - Data Indexing & Filtering",
+          "learn": "Pandas Data Indexing & Filtering",
+          "watch": "Pandas Data Analysis Tutorial - Full Course for Beginners",
+          "practice": "Implement Data Indexing & Filtering with a clean code snippet or mini project",
+          "skill": "Pandas",
+          "topic": "Data Indexing & Filtering",
+          "status": "Not Started",
+          "videoId": "vmEHCJofslg",
+          "videoUrl": "https://www.youtube.com/watch?v=vmEHCJofslg"
+        },
+        {
+          "dayNumber": 16,
+          "title": "Day 16: Power BI - Power Query & Cleaning",
+          "learn": "Power BI Power Query & Cleaning",
+          "watch": "Power BI Desktop & Power Query Tutorial for Beginners",
+          "practice": "Implement Power Query & Cleaning with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Power Query & Cleaning",
+          "status": "Not Started",
+          "videoId": "TmhQCQr_DCA",
+          "videoUrl": "https://www.youtube.com/watch?v=TmhQCQr_DCA"
+        },
+        {
+          "dayNumber": 17,
+          "title": "Day 17: Power BI - Data modeling",
+          "learn": "Power BI Data modeling",
+          "watch": "Power BI Full Course - Learn Power BI in 4 Hours",
+          "practice": "Implement Data modeling with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Data modeling",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        },
+        {
+          "dayNumber": 18,
+          "title": "Day 18: Power BI - DAX (Data Analysis Expressions)",
+          "learn": "Power BI DAX (Data Analysis Expressions)",
+          "watch": "DAX & Data Modeling in Power BI - Formulas and Measures",
+          "practice": "Implement DAX (Data Analysis Expressions) with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "DAX (Data Analysis Expressions)",
+          "status": "Not Started",
+          "videoId": "PQ5lALdFHCU",
+          "videoUrl": "https://www.youtube.com/watch?v=PQ5lALdFHCU"
+        },
+        {
+          "dayNumber": 19,
+          "title": "Day 19: Power BI - Interactive Dashboards",
+          "learn": "Power BI Interactive Dashboards",
+          "watch": "Build an Interactive Executive Sales Dashboard in Power BI",
+          "practice": "Implement Interactive Dashboards with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Interactive Dashboards",
+          "status": "Not Started",
+          "videoId": "VaOhNqNtGGE",
+          "videoUrl": "https://www.youtube.com/watch?v=VaOhNqNtGGE"
+        },
+        {
+          "dayNumber": 20,
+          "title": "Day 20: Power BI - Introduction to Power BI",
+          "learn": "Power BI Introduction to Power BI",
+          "watch": "Power BI Full Course - Learn Power BI in 4 Hours",
+          "practice": "Implement Introduction to Power BI with a clean code snippet or mini project",
+          "skill": "Power BI",
+          "topic": "Introduction to Power BI",
+          "status": "Not Started",
+          "videoId": "AGrl-H87pRU",
+          "videoUrl": "https://www.youtube.com/watch?v=AGrl-H87pRU"
+        }
+      ],
+      "progress": 0,
+      "createdAt": "2026-09-25T11:02:50.782Z"
+    },
+    {
+      "_id": "6abb076d90945dc89b365359",
+      "userId": "6abb076c90945dc89b365358",
+      "targetJob": "Frontend Developer",
+      "targetJobId": "6ab62cfff0cb62c73575cac3",
+      "missingSkills": [
+        "React",
+        "Git"
+      ],
+      "timeframe": "1 Month",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "title": "Week 1 — React: JSX & Components",
+          "description": "Master JSX & Components to bridge your skill gap for Frontend Developer.",
+          "tasks": [
+            {
+              "id": "task-1",
+              "text": "Watch: React Course - Beginner's Tutorial for React JavaScript Library",
+              "skill": "React",
+              "topic": "JSX & Components",
+              "completed": false,
+              "videoId": "bMknfKXIFA8",
+              "videoTitle": "React Course - Beginner's Tutorial for React JavaScript Library",
+              "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+            },
+            {
+              "id": "task-2",
+              "text": "Hands-on Practice: Build a micro-exercise applying JSX & Components",
+              "skill": "React",
+              "topic": "JSX & Components",
+              "completed": false
+            },
+            {
+              "id": "task-3",
+              "text": "Review documentation and solve 2 challenge scenarios in React",
+              "skill": "React",
+              "topic": "JSX & Components",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 2,
+          "title": "Week 2 — Git: Branching & Merging",
+          "description": "Master Branching & Merging to bridge your skill gap for Frontend Developer.",
+          "tasks": [
+            {
+              "id": "task-4",
+              "text": "Watch: Git and GitHub for Beginners - Full Crash Course",
+              "skill": "Git",
+              "topic": "Branching & Merging",
+              "completed": false,
+              "videoId": "RGOj5yH7evk",
+              "videoTitle": "Git and GitHub for Beginners - Full Crash Course",
+              "videoUrl": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+            },
+            {
+              "id": "task-5",
+              "text": "Hands-on Practice: Build a micro-exercise applying Branching & Merging",
+              "skill": "Git",
+              "topic": "Branching & Merging",
+              "completed": false
+            },
+            {
+              "id": "task-6",
+              "text": "Review documentation and solve 2 challenge scenarios in Git",
+              "skill": "Git",
+              "topic": "Branching & Merging",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 3,
+          "title": "Week 3 — React: Hooks (useState, useEffect, useMemo)",
+          "description": "Master Hooks (useState, useEffect, useMemo) to bridge your skill gap for Frontend Developer.",
+          "tasks": [
+            {
+              "id": "task-7",
+              "text": "Watch: React Course - Beginner's Tutorial for React JavaScript Library",
+              "skill": "React",
+              "topic": "Hooks (useState, useEffect, useMemo)",
+              "completed": false,
+              "videoId": "bMknfKXIFA8",
+              "videoTitle": "React Course - Beginner's Tutorial for React JavaScript Library",
+              "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+            },
+            {
+              "id": "task-8",
+              "text": "Hands-on Practice: Build a micro-exercise applying Hooks (useState, useEffect, useMemo)",
+              "skill": "React",
+              "topic": "Hooks (useState, useEffect, useMemo)",
+              "completed": false
+            },
+            {
+              "id": "task-9",
+              "text": "Review documentation and solve 2 challenge scenarios in React",
+              "skill": "React",
+              "topic": "Hooks (useState, useEffect, useMemo)",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "weekNumber": 4,
+          "title": "Week 4 — Git: GitHub Pull Requests",
+          "description": "Master GitHub Pull Requests to bridge your skill gap for Frontend Developer.",
+          "tasks": [
+            {
+              "id": "task-10",
+              "text": "Watch: Git and GitHub for Beginners - Full Crash Course",
+              "skill": "Git",
+              "topic": "GitHub Pull Requests",
+              "completed": false,
+              "videoId": "RGOj5yH7evk",
+              "videoTitle": "Git and GitHub for Beginners - Full Crash Course",
+              "videoUrl": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+            },
+            {
+              "id": "task-11",
+              "text": "Hands-on Practice: Build a micro-exercise applying GitHub Pull Requests",
+              "skill": "Git",
+              "topic": "GitHub Pull Requests",
+              "completed": false
+            },
+            {
+              "id": "task-12",
+              "text": "Review documentation and solve 2 challenge scenarios in Git",
+              "skill": "Git",
+              "topic": "GitHub Pull Requests",
+              "completed": false
+            }
+          ]
+        }
+      ],
+      "dailyTasks": [
+        {
+          "dayNumber": 1,
+          "title": "Day 1: React - JSX & Components",
+          "learn": "React JSX & Components",
+          "watch": "React Course - Beginner's Tutorial for React JavaScript Library",
+          "practice": "Implement JSX & Components with a clean code snippet or mini project",
+          "skill": "React",
+          "topic": "JSX & Components",
+          "status": "Not Started",
+          "videoId": "bMknfKXIFA8",
+          "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+        },
+        {
+          "dayNumber": 2,
+          "title": "Day 2: React - Props & State Management",
+          "learn": "React Props & State Management",
+          "watch": "React Course - Beginner's Tutorial for React JavaScript Library",
+          "practice": "Implement Props & State Management with a clean code snippet or mini project",
+          "skill": "React",
+          "topic": "Props & State Management",
+          "status": "Not Started",
+          "videoId": "bMknfKXIFA8",
+          "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+        },
+        {
+          "dayNumber": 3,
+          "title": "Day 3: React - Hooks (useState, useEffect, useMemo)",
+          "learn": "React Hooks (useState, useEffect, useMemo)",
+          "watch": "React Course - Beginner's Tutorial for React JavaScript Library",
+          "practice": "Implement Hooks (useState, useEffect, useMemo) with a clean code snippet or mini project",
+          "skill": "React",
+          "topic": "Hooks (useState, useEffect, useMemo)",
+          "status": "Not Started",
+          "videoId": "bMknfKXIFA8",
+          "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+        },
+        {
+          "dayNumber": 4,
+          "title": "Day 4: React - Routing with React Router",
+          "learn": "React Routing with React Router",
+          "watch": "React Course - Beginner's Tutorial for React JavaScript Library",
+          "practice": "Implement Routing with React Router with a clean code snippet or mini project",
+          "skill": "React",
+          "topic": "Routing with React Router",
+          "status": "Not Started",
+          "videoId": "bMknfKXIFA8",
+          "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+        },
+        {
+          "dayNumber": 5,
+          "title": "Day 5: React - Context API & Redux Toolkit",
+          "learn": "React Context API & Redux Toolkit",
+          "watch": "React Course - Beginner's Tutorial for React JavaScript Library",
+          "practice": "Implement Context API & Redux Toolkit with a clean code snippet or mini project",
+          "skill": "React",
+          "topic": "Context API & Redux Toolkit",
+          "status": "Not Started",
+          "videoId": "bMknfKXIFA8",
+          "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+        },
+        {
+          "dayNumber": 6,
+          "title": "Day 6: Git - Branching & Merging",
+          "learn": "Git Branching & Merging",
+          "watch": "Git and GitHub for Beginners - Full Crash Course",
+          "practice": "Implement Branching & Merging with a clean code snippet or mini project",
+          "skill": "Git",
+          "topic": "Branching & Merging",
+          "status": "Not Started",
+          "videoId": "RGOj5yH7evk",
+          "videoUrl": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+        },
+        {
+          "dayNumber": 7,
+          "title": "Day 7: Git - Resolving Merge Conflicts",
+          "learn": "Git Resolving Merge Conflicts",
+          "watch": "Git and GitHub for Beginners - Full Crash Course",
+          "practice": "Implement Resolving Merge Conflicts with a clean code snippet or mini project",
+          "skill": "Git",
+          "topic": "Resolving Merge Conflicts",
+          "status": "Not Started",
+          "videoId": "RGOj5yH7evk",
+          "videoUrl": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+        },
+        {
+          "dayNumber": 8,
+          "title": "Day 8: Git - GitHub Pull Requests",
+          "learn": "Git GitHub Pull Requests",
+          "watch": "Git and GitHub for Beginners - Full Crash Course",
+          "practice": "Implement GitHub Pull Requests with a clean code snippet or mini project",
+          "skill": "Git",
+          "topic": "GitHub Pull Requests",
+          "status": "Not Started",
+          "videoId": "RGOj5yH7evk",
+          "videoUrl": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+        },
+        {
+          "dayNumber": 9,
+          "title": "Day 9: Git - Rebase & Stash",
+          "learn": "Git Rebase & Stash",
+          "watch": "Git and GitHub for Beginners - Full Crash Course",
+          "practice": "Implement Rebase & Stash with a clean code snippet or mini project",
+          "skill": "Git",
+          "topic": "Rebase & Stash",
+          "status": "Not Started",
+          "videoId": "RGOj5yH7evk",
+          "videoUrl": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+        },
+        {
+          "dayNumber": 10,
+          "title": "Day 10: Git - Git Init & Commit",
+          "learn": "Git Git Init & Commit",
+          "watch": "Git and GitHub for Beginners - Full Crash Course",
+          "practice": "Implement Git Init & Commit with a clean code snippet or mini project",
+          "skill": "Git",
+          "topic": "Git Init & Commit",
+          "status": "Not Started",
+          "videoId": "RGOj5yH7evk",
+          "videoUrl": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+        },
+        {
+          "dayNumber": 11,
+          "title": "Day 11: React - Hooks (useState, useEffect, useMemo)",
+          "learn": "React Hooks (useState, useEffect, useMemo)",
+          "watch": "React Course - Beginner's Tutorial for React JavaScript Library",
+          "practice": "Implement Hooks (useState, useEffect, useMemo) with a clean code snippet or mini project",
+          "skill": "React",
+          "topic": "Hooks (useState, useEffect, useMemo)",
+          "status": "Not Started",
+          "videoId": "bMknfKXIFA8",
+          "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+        },
+        {
+          "dayNumber": 12,
+          "title": "Day 12: React - Routing with React Router",
+          "learn": "React Routing with React Router",
+          "watch": "React Course - Beginner's Tutorial for React JavaScript Library",
+          "practice": "Implement Routing with React Router with a clean code snippet or mini project",
+          "skill": "React",
+          "topic": "Routing with React Router",
+          "status": "Not Started",
+          "videoId": "bMknfKXIFA8",
+          "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+        },
+        {
+          "dayNumber": 13,
+          "title": "Day 13: React - Context API & Redux Toolkit",
+          "learn": "React Context API & Redux Toolkit",
+          "watch": "React Course - Beginner's Tutorial for React JavaScript Library",
+          "practice": "Implement Context API & Redux Toolkit with a clean code snippet or mini project",
+          "skill": "React",
+          "topic": "Context API & Redux Toolkit",
+          "status": "Not Started",
+          "videoId": "bMknfKXIFA8",
+          "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+        },
+        {
+          "dayNumber": 14,
+          "title": "Day 14: React - JSX & Components",
+          "learn": "React JSX & Components",
+          "watch": "React Course - Beginner's Tutorial for React JavaScript Library",
+          "practice": "Implement JSX & Components with a clean code snippet or mini project",
+          "skill": "React",
+          "topic": "JSX & Components",
+          "status": "Not Started",
+          "videoId": "bMknfKXIFA8",
+          "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+        },
+        {
+          "dayNumber": 15,
+          "title": "Day 15: React - Props & State Management",
+          "learn": "React Props & State Management",
+          "watch": "React Course - Beginner's Tutorial for React JavaScript Library",
+          "practice": "Implement Props & State Management with a clean code snippet or mini project",
+          "skill": "React",
+          "topic": "Props & State Management",
+          "status": "Not Started",
+          "videoId": "bMknfKXIFA8",
+          "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8"
+        },
+        {
+          "dayNumber": 16,
+          "title": "Day 16: Git - GitHub Pull Requests",
+          "learn": "Git GitHub Pull Requests",
+          "watch": "Git and GitHub for Beginners - Full Crash Course",
+          "practice": "Implement GitHub Pull Requests with a clean code snippet or mini project",
+          "skill": "Git",
+          "topic": "GitHub Pull Requests",
+          "status": "Not Started",
+          "videoId": "RGOj5yH7evk",
+          "videoUrl": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+        },
+        {
+          "dayNumber": 17,
+          "title": "Day 17: Git - Rebase & Stash",
+          "learn": "Git Rebase & Stash",
+          "watch": "Git and GitHub for Beginners - Full Crash Course",
+          "practice": "Implement Rebase & Stash with a clean code snippet or mini project",
+          "skill": "Git",
+          "topic": "Rebase & Stash",
+          "status": "Not Started",
+          "videoId": "RGOj5yH7evk",
+          "videoUrl": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+        },
+        {
+          "dayNumber": 18,
+          "title": "Day 18: Git - Git Init & Commit",
+          "learn": "Git Git Init & Commit",
+          "watch": "Git and GitHub for Beginners - Full Crash Course",
+          "practice": "Implement Git Init & Commit with a clean code snippet or mini project",
+          "skill": "Git",
+          "topic": "Git Init & Commit",
+          "status": "Not Started",
+          "videoId": "RGOj5yH7evk",
+          "videoUrl": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+        },
+        {
+          "dayNumber": 19,
+          "title": "Day 19: Git - Branching & Merging",
+          "learn": "Git Branching & Merging",
+          "watch": "Git and GitHub for Beginners - Full Crash Course",
+          "practice": "Implement Branching & Merging with a clean code snippet or mini project",
+          "skill": "Git",
+          "topic": "Branching & Merging",
+          "status": "Not Started",
+          "videoId": "RGOj5yH7evk",
+          "videoUrl": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+        },
+        {
+          "dayNumber": 20,
+          "title": "Day 20: Git - Resolving Merge Conflicts",
+          "learn": "Git Resolving Merge Conflicts",
+          "watch": "Git and GitHub for Beginners - Full Crash Course",
+          "practice": "Implement Resolving Merge Conflicts with a clean code snippet or mini project",
+          "skill": "Git",
+          "topic": "Resolving Merge Conflicts",
+          "status": "Not Started",
+          "videoId": "RGOj5yH7evk",
+          "videoUrl": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+        }
+      ],
+      "progress": 0,
+      "createdAt": "2026-09-29T00:33:49.325Z",
+      "updatedAt": "2026-09-29T00:40:14.825Z"
+    }
+  ],
+  "youtubeResources": [
+    {
+      "_id": "ytres_0001",
+      "videoId": "zbMHLJ0dY4w",
+      "title": "SQL Tutorial - Full Database Course for Beginners",
+      "channel": "Edureka",
+      "skill": "SQL",
+      "topic": "SQL Fundamentals",
+      "level": "Beginner",
+      "duration": "4:20:38",
+      "thumbnail": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=600&auto=format&fit=crop&q=80",
+      "description": "Master the core fundamentals of database management systems, relational tables, and basic queries.",
+      "url": "https://www.youtube.com/watch?v=zbMHLJ0dY4w",
+      "createdAt": "2026-09-25T10:08:50.155Z"
+    },
+    {
+      "_id": "ytres_0002",
+      "videoId": "7S_tz1z_5bA",
+      "title": "SQL SELECT and WHERE Clause Masterclass",
+      "channel": "Programming with Mosh",
+      "skill": "SQL",
+      "topic": "SELECT and WHERE",
+      "level": "Beginner",
+      "duration": "14:22",
+      "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80",
+      "description": "Learn how to filter and query datasets efficiently using SELECT statements and complex WHERE conditions.",
+      "url": "https://www.youtube.com/watch?v=7S_tz1z_5bA",
+      "createdAt": "2026-09-25T10:08:50.157Z"
+    },
+    {
+      "_id": "ytres_0003",
+      "videoId": "LXwfzIRD-Ds",
+      "title": "SQL GROUP BY and HAVING Clause Explained",
+      "channel": "Alex The Analyst",
+      "skill": "SQL",
+      "topic": "GROUP BY and Aggregations",
+      "level": "Beginner",
+      "duration": "18:45",
+      "thumbnail": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80",
+      "description": "Master COUNT, SUM, AVG, MIN, MAX along with GROUP BY and HAVING clauses with practical examples.",
+      "url": "https://www.youtube.com/watch?v=LXwfzIRD-Ds",
+      "createdAt": "2026-09-25T10:08:50.157Z"
+    },
+    {
+      "_id": "ytres_0004",
+      "videoId": "9yeOJ0ZMUYw",
+      "title": "SQL JOINs Tutorial - Inner, Left, Right, Full Outer Joins",
+      "channel": "Alex The Analyst",
+      "skill": "SQL",
+      "topic": "JOIN (Inner, Left, Right)",
+      "level": "Intermediate",
+      "duration": "19:34",
+      "thumbnail": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&auto=format&fit=crop&q=80",
+      "description": "Learn SQL JOINs with clear visual diagrams and step-by-step real database examples.",
+      "url": "https://www.youtube.com/watch?v=9yeOJ0ZMUYw",
+      "createdAt": "2026-09-25T10:08:50.157Z"
+    },
+    {
+      "_id": "ytres_0005",
+      "videoId": "nJIEIzF7tDw",
+      "title": "SQL Subqueries Tutorial - Nested & Correlated Queries",
+      "channel": "techTFQ",
+      "skill": "SQL",
+      "topic": "Subqueries",
+      "level": "Intermediate",
+      "duration": "22:15",
+      "thumbnail": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&auto=format&fit=crop&q=80",
+      "description": "Understand scalar subqueries, correlated subqueries, and subqueries in SELECT, FROM, and WHERE clauses.",
+      "url": "https://www.youtube.com/watch?v=nJIEIzF7tDw",
+      "createdAt": "2026-09-25T10:08:50.157Z"
+    },
+    {
+      "_id": "ytres_0006",
+      "videoId": "QNfnuK-1YYY",
+      "title": "SQL CTE (Common Table Expressions) Tutorial",
+      "channel": "techTFQ",
+      "skill": "SQL",
+      "topic": "CTE (Common Table Expressions)",
+      "level": "Intermediate",
+      "duration": "16:50",
+      "thumbnail": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&auto=format&fit=crop&q=80",
+      "description": "Write readable, modular SQL queries using WITH clauses and CTEs to structure complex data pipelines.",
+      "url": "https://www.youtube.com/watch?v=QNfnuK-1YYY",
+      "createdAt": "2026-09-25T10:08:50.157Z"
+    },
+    {
+      "_id": "ytres_0007",
+      "videoId": "Ww71knvhQ-s",
+      "title": "SQL Window Functions Tutorial - ROW_NUMBER, RANK, DENSE_RANK",
+      "channel": "techTFQ",
+      "skill": "SQL",
+      "topic": "Window Functions",
+      "level": "Advanced",
+      "duration": "31:40",
+      "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&auto=format&fit=crop&q=80",
+      "description": "Deep dive into OVER, PARTITION BY, LEAD, LAG, and ranking window functions with real interview problems.",
+      "url": "https://www.youtube.com/watch?v=Ww71knvhQ-s",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0008",
+      "videoId": "qfyynHBFOsM",
+      "title": "Real-World SQL Portfolio Project for Data Analysts",
+      "channel": "Alex The Analyst",
+      "skill": "SQL",
+      "topic": "SQL Projects",
+      "level": "Intermediate",
+      "duration": "45:10",
+      "thumbnail": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80",
+      "description": "Build an end-to-end data cleaning and exploratory analysis portfolio project using SQL.",
+      "url": "https://www.youtube.com/watch?v=qfyynHBFOsM",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0009",
+      "videoId": "7mz73uXD9DA",
+      "title": "Top SQL Interview Questions & Query Walkthroughs",
+      "channel": "Luke Barousse",
+      "skill": "SQL",
+      "topic": "SQL Interview Practice",
+      "level": "Intermediate",
+      "duration": "28:15",
+      "thumbnail": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop&q=80",
+      "description": "Practice the most commonly asked technical SQL interview questions with live coding walkthroughs.",
+      "url": "https://www.youtube.com/watch?v=7mz73uXD9DA",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0010",
+      "videoId": "AGrl-H87pRU",
+      "title": "Power BI Full Course - Learn Power BI in 4 Hours",
+      "channel": "Edureka",
+      "skill": "Power BI",
+      "topic": "Introduction to Power BI",
+      "level": "Beginner",
+      "duration": "3:50:12",
+      "thumbnail": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&auto=format&fit=crop&q=80",
+      "description": "Comprehensive introduction to Power BI interface, data loading, report creation, and visualizations.",
+      "url": "https://www.youtube.com/watch?v=AGrl-H87pRU",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0011",
+      "videoId": "TmhQCQr_DCA",
+      "title": "Power BI Desktop & Power Query Tutorial for Beginners",
+      "channel": "Kevin Stratvert",
+      "skill": "Power BI",
+      "topic": "Power Query & Cleaning",
+      "level": "Beginner",
+      "duration": "24:30",
+      "thumbnail": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80",
+      "description": "Learn how to transform messy spreadsheets into clean, structured data models using Power Query.",
+      "url": "https://www.youtube.com/watch?v=TmhQCQr_DCA",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0012",
+      "videoId": "PQ5lALdFHCU",
+      "title": "DAX & Data Modeling in Power BI - Formulas and Measures",
+      "channel": "Chandoo",
+      "skill": "Power BI",
+      "topic": "DAX (Data Analysis Expressions)",
+      "level": "Intermediate",
+      "duration": "32:15",
+      "thumbnail": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=600&auto=format&fit=crop&q=80",
+      "description": "Master CALCULATE, FILTER, RELATED, SUMX and time intelligence functions in DAX.",
+      "url": "https://www.youtube.com/watch?v=PQ5lALdFHCU",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0013",
+      "videoId": "VaOhNqNtGGE",
+      "title": "Build an Interactive Executive Sales Dashboard in Power BI",
+      "channel": "Kevin Stratvert",
+      "skill": "Power BI",
+      "topic": "Interactive Dashboards",
+      "level": "Intermediate",
+      "duration": "48:20",
+      "thumbnail": "https://images.unsplash.com/photo-1542744094-3a31f272c490?w=600&auto=format&fit=crop&q=80",
+      "description": "Step-by-step project creating a dynamic, KPI-driven business intelligence dashboard with custom themes.",
+      "url": "https://www.youtube.com/watch?v=VaOhNqNtGGE",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0014",
+      "videoId": "xxpc-HPKN28",
+      "title": "Statistics for Data Science - Full University Course",
+      "channel": "freeCodeCamp.org",
+      "skill": "Statistics",
+      "topic": "Descriptive Statistics",
+      "level": "Beginner",
+      "duration": "8:15:00",
+      "thumbnail": "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=600&auto=format&fit=crop&q=80",
+      "description": "Learn statistics in this complete course for beginners: mean, median, mode, standard deviation, and probability.",
+      "url": "https://www.youtube.com/watch?v=xxpc-HPKN28",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0015",
+      "videoId": "0zZYBALbZgg",
+      "title": "Hypothesis Testing and p-values Explained Clearly",
+      "channel": "StatQuest with Josh Starmer",
+      "skill": "Statistics",
+      "topic": "Hypothesis Testing & p-values",
+      "level": "Intermediate",
+      "duration": "15:20",
+      "thumbnail": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&auto=format&fit=crop&q=80",
+      "description": "Never be confused by p-values, null hypotheses, and significance levels again.",
+      "url": "https://www.youtube.com/watch?v=0zZYBALbZgg",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0016",
+      "videoId": "i_LwzRVP7bg",
+      "title": "Machine Learning for Everybody - Full Course",
+      "channel": "freeCodeCamp.org",
+      "skill": "Machine Learning",
+      "topic": "Supervised Learning (Regression, Classification)",
+      "level": "Beginner",
+      "duration": "3:53:00",
+      "thumbnail": "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=600&auto=format&fit=crop&q=80",
+      "description": "Learn Machine Learning with Python, TensorFlow, and Scikit-Learn in this hands-on course.",
+      "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0017",
+      "videoId": "7eh4d6sabA0",
+      "title": "Machine Learning Classification Algorithms Visualized",
+      "channel": "StatQuest with Josh Starmer",
+      "skill": "Machine Learning",
+      "topic": "Model Evaluation & Metrics",
+      "level": "Intermediate",
+      "duration": "21:10",
+      "thumbnail": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&auto=format&fit=crop&q=80",
+      "description": "Understand confusion matrices, precision, recall, F1-score, ROC-AUC, and cross validation.",
+      "url": "https://www.youtube.com/watch?v=7eh4d6sabA0",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0018",
+      "videoId": "_uQrJ0TkZlc",
+      "title": "Python Tutorial for Beginners - Full Course",
+      "channel": "Programming with Mosh",
+      "skill": "Python",
+      "topic": "Syntax & Basics",
+      "level": "Beginner",
+      "duration": "6:14:07",
+      "thumbnail": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=600&auto=format&fit=crop&q=80",
+      "description": "Python tutorial for beginners! Learn Python programming from the ground up with interactive exercises.",
+      "url": "https://www.youtube.com/watch?v=_uQrJ0TkZlc",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0019",
+      "videoId": "rfscVS0vtbw",
+      "title": "Python Functions & Modules Tutorial",
+      "channel": "Corey Schafer",
+      "skill": "Python",
+      "topic": "Functions & Modules",
+      "level": "Beginner",
+      "duration": "21:35",
+      "thumbnail": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600&auto=format&fit=crop&q=80",
+      "description": "Detailed explanation of writing modular functions, positional arguments, *args, **kwargs, and imports.",
+      "url": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0020",
+      "videoId": "bMknfKXIFA8",
+      "title": "React Course - Beginner's Tutorial for React JavaScript Library",
+      "channel": "freeCodeCamp.org",
+      "skill": "React",
+      "topic": "JSX & Components",
+      "level": "Beginner",
+      "duration": "11:55:00",
+      "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=600&auto=format&fit=crop&q=80",
+      "description": "Comprehensive React course covering JSX, state, props, hooks, APIs, and modern frontend architecture.",
+      "url": "https://www.youtube.com/watch?v=bMknfKXIFA8",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0021",
+      "videoId": "fBNz5xF-Kx4",
+      "title": "Node.js and Express.js Full Course - Build REST APIs",
+      "channel": "freeCodeCamp.org",
+      "skill": "Node.js",
+      "topic": "Express.js Routing & Middleware",
+      "level": "Intermediate",
+      "duration": "8:16:00",
+      "thumbnail": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=600&auto=format&fit=crop&q=80",
+      "description": "Learn Node.js, Express, middleware, asynchronous patterns, and RESTful API architecture.",
+      "url": "https://www.youtube.com/watch?v=fBNz5xF-Kx4",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0022",
+      "videoId": "vmEHCJofslg",
+      "title": "Pandas Data Analysis Tutorial - Full Course for Beginners",
+      "channel": "Keith Galli",
+      "skill": "Pandas",
+      "topic": "DataFrames & Series",
+      "level": "Beginner",
+      "duration": "1:00:20",
+      "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80",
+      "description": "Learn how to read, filter, sort, group, and aggregate real-world data with Python Pandas.",
+      "url": "https://www.youtube.com/watch?v=vmEHCJofslg",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0023",
+      "videoId": "Vl0H-qTclOg",
+      "title": "Excel Tutorial for Beginners - Complete Spreadsheet Training",
+      "channel": "freeCodeCamp.org",
+      "skill": "Excel",
+      "topic": "Formulas & Functions",
+      "level": "Beginner",
+      "duration": "2:26:00",
+      "thumbnail": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop&q=80",
+      "description": "Master Excel spreadsheets, formulas, VLOOKUP, pivot tables, and data visualization.",
+      "url": "https://www.youtube.com/watch?v=Vl0H-qTclOg",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0024",
+      "videoId": "RGOj5yH7evk",
+      "title": "Git and GitHub for Beginners - Full Crash Course",
+      "channel": "freeCodeCamp.org",
+      "skill": "Git",
+      "topic": "Git Init & Commit",
+      "level": "Beginner",
+      "duration": "1:08:00",
+      "thumbnail": "https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=600&auto=format&fit=crop&q=80",
+      "description": "Learn version control, git repositories, branching, merge conflicts, and GitHub collaboration.",
+      "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0025",
+      "videoId": "fqMOX6JJhGo",
+      "title": "Docker Full Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "skill": "Docker",
+      "topic": "Dockerfiles & Image Building",
+      "level": "Intermediate",
+      "duration": "2:10:00",
+      "thumbnail": "https://images.unsplash.com/photo-1607799279861-4dd421887fb3?w=600&auto=format&fit=crop&q=80",
+      "description": "Understand containerization, Dockerfiles, container networking, and Docker Compose.",
+      "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    },
+    {
+      "_id": "ytres_0026",
+      "videoId": "k1RI5locZE4",
+      "title": "AWS Certified Cloud Practitioner Training",
+      "channel": "Edureka",
+      "skill": "AWS",
+      "topic": "Cloud Fundamentals",
+      "level": "Beginner",
+      "duration": "3:45:00",
+      "thumbnail": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format&fit=crop&q=80",
+      "description": "Learn Amazon Web Services core infrastructure, EC2, S3, RDS, IAM, and cloud architecture.",
+      "url": "https://www.youtube.com/watch?v=k1RI5locZE4",
+      "createdAt": "2026-09-25T10:08:50.158Z"
+    }
+  ],
+  "savedVideos": [
+    {
+      "_id": "6ab63268a7d27039c4d1099b",
+      "userId": "6ab62cfff0cb62c73575cae9",
+      "videoId": "_uQrJ0TkZlc",
+      "title": "Syntax & Basics",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T08:35:52.762Z",
+      "createdAt": "2026-09-25T08:35:52.764Z"
+    },
+    {
+      "_id": "6ab63533a7d27039c4d109a4",
+      "userId": "6ab63371a7d27039c4d109a2",
+      "videoId": "HXV3zeRR3h4",
+      "title": "SQL Tutorial - Full Database Course for Beginners",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T08:47:47.517Z",
+      "createdAt": "2026-09-25T08:47:47.520Z"
+    },
+    {
+      "_id": "6ab6353fa7d27039c4d109a5",
+      "userId": "6ab63371a7d27039c4d109a2",
+      "videoId": "7S_tz1z_5bA",
+      "title": "SQL SELECT and WHERE Clause Masterclass",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T08:47:59.147Z",
+      "createdAt": "2026-09-25T08:47:59.152Z"
+    },
+    {
+      "_id": "6ab6354ba7d27039c4d109a6",
+      "userId": "6ab63371a7d27039c4d109a2",
+      "videoId": "0r5jFndxfl0",
+      "title": "SQL GROUP BY and Aggregate Functions Explained",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T08:48:11.671Z",
+      "createdAt": "2026-09-25T08:48:11.674Z"
+    },
+    {
+      "_id": "6ab63556a7d27039c4d109a7",
+      "userId": "6ab63371a7d27039c4d109a2",
+      "videoId": "K4w3E3P0_xM",
+      "title": "SQL CTE (Common Table Expressions) Tutorial",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T08:48:22.250Z",
+      "createdAt": "2026-09-25T08:48:22.295Z"
+    },
+    {
+      "_id": "6ab635aba7d27039c4d109a8",
+      "userId": "6ab63371a7d27039c4d109a2",
+      "videoId": "7gD9qg58w8o",
+      "title": "Top 10 SQL Interview Questions and Answers",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T08:49:47.527Z",
+      "createdAt": "2026-09-25T08:49:47.536Z"
+    },
+    {
+      "_id": "6ab635ffa7d27039c4d109a9",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "videoId": "AGrl-H87pRU",
+      "title": "Introduction to Power BI",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T08:51:11.821Z",
+      "createdAt": "2026-09-25T08:51:11.826Z",
+      "updatedAt": "2026-09-25T10:16:15.357Z"
+    },
+    {
+      "_id": "6ab63610a7d27039c4d109aa",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "videoId": "kXv6p84f_s8",
+      "title": "Build an Interactive Executive Sales Dashboard in Power BI",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T08:51:28.526Z",
+      "createdAt": "2026-09-25T08:51:28.532Z"
+    },
+    {
+      "_id": "6ab63700a7d27039c4d109ab",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "videoId": "TmhQCQr_EvQ",
+      "title": "DAX for Power BI Beginners - Core Formulas & Measures",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T08:55:28.476Z",
+      "createdAt": "2026-09-25T08:55:28.480Z"
+    },
+    {
+      "_id": "6ab64a09a7d27039c4d109ac",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "videoId": "TmhQCQr_DCA",
+      "title": "Power BI Desktop & Power Query Tutorial for Beginners",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Completed",
+      "addedDate": "2026-09-25T10:16:41.155Z",
+      "createdAt": "2026-09-25T10:16:41.163Z",
+      "completedDate": "2026-09-25T10:45:38.556Z",
+      "updatedAt": "2026-09-25T10:45:38.558Z"
+    },
+    {
+      "_id": "6ab64a14a7d27039c4d109ad",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "videoId": "PQ5lALdFHCU",
+      "title": "DAX & Data Modeling in Power BI - Formulas and Measures",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Completed",
+      "addedDate": "2026-09-25T10:16:52.549Z",
+      "createdAt": "2026-09-25T10:16:52.552Z",
+      "updatedAt": "2026-09-25T10:46:13.366Z",
+      "completedDate": "2026-09-25T10:46:13.365Z"
+    },
+    {
+      "_id": "6ab64b17a7d27039c4d109ae",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "videoId": "0zZYBALbZgg",
+      "title": "Hypothesis Testing and p-values Explained Clearly",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T10:21:11.294Z",
+      "createdAt": "2026-09-25T10:21:11.299Z",
+      "updatedAt": "2026-09-29T08:13:30.681Z"
+    },
+    {
+      "_id": "6ab64b2fa7d27039c4d109af",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "videoId": "xxpc-HPKN28",
+      "title": "Statistics for Data Science - Full University Course",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T10:21:35.969Z",
+      "createdAt": "2026-09-25T10:21:35.973Z"
+    },
+    {
+      "_id": "6ab651f888cb909917b4807a",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "videoId": "VaOhNqNtGGE",
+      "title": "Build an Interactive Executive Sales Dashboard in Power BI",
+      "channel": "Kevin Stratvert",
+      "thumbnail": "https://i.ytimg.com/vi/VaOhNqNtGGE/hqdefault.jpg",
+      "skill": "Power BI",
+      "topic": "Interactive Dashboards",
+      "duration": "15m",
+      "status": "Completed",
+      "addedDate": "2026-09-25T10:50:32.180Z",
+      "createdAt": "2026-09-25T10:50:32.182Z",
+      "completedDate": "2026-09-25T10:50:32.201Z",
+      "updatedAt": "2026-09-25T10:50:32.202Z"
+    },
+    {
+      "_id": "6ab653c988cb909917b4807b",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "videoId": "i_LwzRVP7bg",
+      "title": "Machine Learning for Everybody - Full Course",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T10:58:17.981Z",
+      "createdAt": "2026-09-25T10:58:17.985Z",
+      "updatedAt": "2026-09-26T01:00:18.059Z"
+    },
+    {
+      "_id": "6ab6553c88cb909917b4807e",
+      "userId": "6ab654da88cb909917b4807c",
+      "videoId": "7S_tz1z_5bA",
+      "title": "SQL SELECT and WHERE Clause Masterclass",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T11:04:28.265Z",
+      "createdAt": "2026-09-25T11:04:28.269Z",
+      "updatedAt": "2026-09-26T08:48:40.686Z"
+    },
+    {
+      "_id": "6ab6554688cb909917b4807f",
+      "userId": "6ab654da88cb909917b4807c",
+      "videoId": "LXwfzIRD-Ds",
+      "title": "SQL GROUP BY and HAVING Clause Explained",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T11:04:38.714Z",
+      "createdAt": "2026-09-25T11:04:38.721Z",
+      "updatedAt": "2026-09-26T05:35:05.712Z"
+    },
+    {
+      "_id": "6ab6555388cb909917b48080",
+      "userId": "6ab654da88cb909917b4807c",
+      "videoId": "bMknfKXIFA8",
+      "title": "React Course - Beginner's Tutorial for React JavaScript Library",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-25T11:04:51.388Z",
+      "createdAt": "2026-09-25T11:04:51.395Z"
+    },
+    {
+      "_id": "6ab717758c0a586463865f85",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "videoId": "HXV3zeRR3h4",
+      "title": "SQL Tutorial - Full Database Course for Beginners",
+      "channel": "freeCodeCamp.org",
+      "thumbnail": "https://i.ytimg.com/vi/HXV3zeRR3h4/hqdefault.jpg",
+      "skill": "SQL",
+      "topic": "Database Fundamentals",
+      "duration": "15m",
+      "status": "Completed",
+      "addedDate": "2026-09-26T00:53:09.669Z",
+      "createdAt": "2026-09-26T00:53:09.671Z",
+      "completedDate": "2026-09-26T00:55:55.851Z",
+      "updatedAt": "2026-09-26T00:55:55.854Z"
+    },
+    {
+      "_id": "6ab747043c2793bf2f84674e",
+      "userId": "6ab654da88cb909917b4807c",
+      "videoId": "zbMHLJ0dY4w",
+      "title": "SQL Tutorial - Full Database Course for Beginners",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-26T04:16:04.713Z",
+      "createdAt": "2026-09-26T04:16:04.739Z"
+    },
+    {
+      "_id": "6abb081b90945dc89b36535a",
+      "userId": "6abb076c90945dc89b365358",
+      "videoId": "_uQrJ0TkZlc",
+      "title": "Syntax & Basics",
+      "channel": "",
+      "thumbnail": "",
+      "skill": "General",
+      "topic": "",
+      "status": "Started",
+      "addedDate": "2026-09-29T00:36:43.672Z",
+      "createdAt": "2026-09-29T00:36:43.682Z"
+    }
+  ],
+  "learningProgress": [
+    {
+      "_id": "6ab62cfff0cb62c73575caeb",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "skillName": "Power BI",
+      "completedTopics": [
+        "Introduction to Power BI",
+        "Importing data & Data types",
+        "Power Query & Cleaning",
+        "DAX (Data Analysis Expressions)",
+        "Interactive Dashboards"
+      ],
+      "completedVideos": [
+        "AGrl-H87pRU",
+        "TmhQCQr_DCA",
+        "PQ5lALdFHCU",
+        "VaOhNqNtGGE"
+      ],
+      "totalTopics": 7,
+      "progressPercentage": 71,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "lastUpdated": "2026-09-25T10:50:32.208Z",
+      "updatedAt": "2026-09-25T10:50:32.209Z"
+    },
+    {
+      "_id": "6ab632c1a7d27039c4d1099c",
+      "userId": "6ab62cfff0cb62c73575cae9",
+      "skillName": "Python",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-25T08:37:21.010Z"
+    },
+    {
+      "_id": "6ab632c1a7d27039c4d1099d",
+      "userId": "6ab62cfff0cb62c73575cae9",
+      "skillName": "SQL",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-25T08:37:21.019Z"
+    },
+    {
+      "_id": "6ab632c1a7d27039c4d1099e",
+      "userId": "6ab62cfff0cb62c73575cae9",
+      "skillName": "Pandas",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-25T08:37:21.030Z"
+    },
+    {
+      "_id": "6ab632c1a7d27039c4d1099f",
+      "userId": "6ab62cfff0cb62c73575cae9",
+      "skillName": "Power BI",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-25T08:37:21.039Z"
+    },
+    {
+      "_id": "6ab632c1a7d27039c4d109a0",
+      "userId": "6ab62cfff0cb62c73575cae9",
+      "skillName": "Statistics",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-25T08:37:21.050Z"
+    },
+    {
+      "_id": "6ab632c1a7d27039c4d109a1",
+      "userId": "6ab62cfff0cb62c73575cae9",
+      "skillName": "Machine Learning",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-25T08:37:21.059Z"
+    },
+    {
+      "_id": "6ab717758c0a586463865f83",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "skillName": "Statistics",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-26T00:53:09.629Z"
+    },
+    {
+      "_id": "6ab717758c0a586463865f84",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "skillName": "Machine Learning",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-26T00:53:09.633Z"
+    },
+    {
+      "_id": "6ab717758c0a586463865f86",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "skillName": "SQL",
+      "completedTopics": [
+        "Database Fundamentals",
+        "SQL Basics"
+      ],
+      "completedVideos": [
+        "HXV3zeRR3h4"
+      ],
+      "totalTopics": 6,
+      "progressPercentage": 33,
+      "isCompleted": false,
+      "createdAt": "2026-09-26T00:53:09.700Z",
+      "lastUpdated": "2026-09-26T00:55:55.896Z",
+      "updatedAt": "2026-09-26T00:55:55.899Z"
+    },
+    {
+      "_id": "6abb083b90945dc89b36535b",
+      "userId": "6abb076c90945dc89b365358",
+      "skillName": "SQL",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-29T00:37:15.038Z"
+    },
+    {
+      "_id": "6abb083b90945dc89b36535c",
+      "userId": "6abb076c90945dc89b365358",
+      "skillName": "Pandas",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-29T00:37:15.056Z"
+    },
+    {
+      "_id": "6abb083b90945dc89b36535d",
+      "userId": "6abb076c90945dc89b365358",
+      "skillName": "Power BI",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-29T00:37:15.076Z"
+    },
+    {
+      "_id": "6abb083b90945dc89b36535e",
+      "userId": "6abb076c90945dc89b365358",
+      "skillName": "Statistics",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-29T00:37:15.094Z"
+    },
+    {
+      "_id": "6abb083b90945dc89b36535f",
+      "userId": "6abb076c90945dc89b365358",
+      "skillName": "Machine Learning",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-29T00:37:15.109Z"
+    },
+    {
+      "_id": "6abb08ee90945dc89b365360",
+      "userId": "6abb076c90945dc89b365358",
+      "skillName": "React",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-29T00:40:14.847Z"
+    },
+    {
+      "_id": "6abb08ee90945dc89b365361",
+      "userId": "6abb076c90945dc89b365358",
+      "skillName": "Git",
+      "completedTopics": [],
+      "completedVideos": [],
+      "totalTopics": 6,
+      "progressPercentage": 0,
+      "isCompleted": false,
+      "verifiedInSkillMatch": false,
+      "createdAt": "2026-09-29T00:40:14.865Z"
+    }
+  ],
+  "savedJobs": [
+    {
+      "_id": "6ab717f1dbd64912a61012bb",
+      "userId": "6ab62cfff0cb62c73575cae8",
+      "jobId": "6ab62cfff0cb62c73575cac1",
+      "savedAt": "2026-09-26T00:55:13.553Z",
+      "createdAt": "2026-09-26T00:55:13.555Z"
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillSync Career Extension</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <!-- Extension Top Header -->
+    <header class="popup-header">
+      <div class="logo-box">
+        <img src="icons/logo.svg" alt="SkillSync Logo" class="brand-logo-img" />
+        <span class="logo-text">SkillSync</span>
+      </div>
+      <div class="header-right">
+        <span id="connection-status" class="status-indicator">Checking...</span>
+        <button id="open-site-direct-btn" class="icon-btn" title="Open SkillSync Web App">🌐</button>
+      </div>
+    </header>
+
+    <!-- NOT LOGGED IN VIEW -->
+    <div id="auth-section" class="view-section">
+      <div class="auth-welcome-card">
+        <h3>Connect to SkillSync</h3>
+        <p class="subtext">
+          Access your skill gaps, verified roadmap, and sync YouTube learning lessons directly from your browser.
+        </p>
+
+        <!-- 1-Click Demo Login -->
+        <div class="demo-box">
+          <span class="demo-tag">⚡ Quick 1-Click Login</span>
+          <div class="demo-btns-row">
+            <button type="button" id="ext-demo-user-btn" class="btn btn-primary btn-sm">
+              Demo User (demo@skillsync.com)
+            </button>
+          </div>
+        </div>
+
+        <form id="extension-login-form">
+          <div class="form-group">
+            <label for="ext-email">Email Address</label>
+            <input type="email" id="ext-email" class="form-control" value="demo@skillsync.com" required placeholder="name@example.com">
+          </div>
+          <div class="form-group">
+            <label for="ext-password">Password</label>
+            <input type="password" id="ext-password" class="form-control" value="Demo@123" required placeholder="••••••••">
+          </div>
+
+          <div class="form-group port-selector-group">
+            <label for="ext-port-select">Local Backend URL</label>
+            <select id="ext-port-select" class="form-control">
+              <option value="http://localhost:5000">http://localhost:5000 (Standard)</option>
+              <option value="http://localhost:3000">http://localhost:3000 (Alternative)</option>
+              <option value="http://127.0.0.1:5000">http://127.0.0.1:5000</option>
+              <option value="http://127.0.0.1:3000">http://127.0.0.1:3000</option>
+            </select>
+          </div>
+
+          <button type="submit" id="login-submit-btn" class="btn btn-primary btn-block">
+            Sign In & Connect
+          </button>
+        </form>
+        <div id="login-error" class="error-msg" style="display: none;"></div>
+      </div>
+    </div>
+
+    <!-- LOGGED IN VIEW -->
+    <div id="user-section" class="view-section" style="display: none;">
+      <!-- User Profile Strip -->
+      <div class="user-strip">
+        <div class="user-avatar-circle">👤</div>
+        <div class="user-info-text">
+          <strong id="user-name">Alex Morgan</strong>
+          <span id="user-role" class="badge-role">Data Analyst Goal</span>
+        </div>
+        <button id="ext-logout-btn" class="btn-text" title="Disconnect Account">Disconnect</button>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="popup-tabs">
+        <button class="tab-btn active" data-tab="tab-dashboard">Dashboard</button>
+        <button class="tab-btn" data-tab="tab-gaps">Skill Gaps</button>
+        <button class="tab-btn" data-tab="tab-skills">My Skills</button>
+        <button class="tab-btn" data-tab="tab-roadmap">Roadmap</button>
+        <button class="tab-btn" data-tab="tab-saved">Saved</button>
+        <button class="tab-btn" data-tab="tab-youtube" id="tab-yt-btn">YouTube</button>
+      </nav>
+
+      <!-- TAB 1: DASHBOARD -->
+      <div id="tab-dashboard" class="tab-content active">
+        <!-- Quick Metrics -->
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span class="stat-label">Skill Match</span>
+            <span id="stat-match" class="stat-value text-green">--%</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Skill Gaps</span>
+            <span id="stat-gaps" class="stat-value text-amber">--</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Roadmap Pace</span>
+            <span id="stat-progress" class="stat-value text-blue">--%</span>
+          </div>
+        </div>
+
+        <!-- Continue Learning Recommendation -->
+        <div class="continue-card">
+          <div class="continue-header">
+            <span class="badge-pill">⚡ Next Queued Lesson</span>
+            <span id="continue-skill-badge" class="badge-subtle">SQL</span>
+          </div>
+          <h4 id="continue-topic-title" class="continue-title">SQL Fundamentals & Queries</h4>
+          <p class="continue-subtext">Vetted YouTube video queued up in your personalized roadmap.</p>
+          <div class="continue-actions">
+            <button id="continue-watch-btn" class="btn btn-primary btn-sm">▶ Watch Now</button>
+            <button id="continue-roadmap-link-btn" class="btn btn-outline btn-sm">View Roadmap</button>
+          </div>
+        </div>
+
+        <!-- User Profile Snapshot -->
+        <div class="profile-snapshot-card">
+          <h4>Profile Details</h4>
+          <div class="snapshot-row">
+            <span>Career Goal:</span>
+            <strong id="snap-goal">Data Analyst</strong>
+          </div>
+          <div class="snapshot-row">
+            <span>Education:</span>
+            <strong id="snap-edu">B.S. in Computer Science</strong>
+          </div>
+          <div class="snapshot-row">
+            <span>Location:</span>
+            <strong id="snap-location">Remote</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: SKILL GAPS -->
+      <div id="tab-gaps" class="tab-content">
+        <div class="tab-header-row">
+          <h4>Identified Skill Gaps</h4>
+          <span class="badge-gap" id="gaps-count-badge">0 Gaps</span>
+        </div>
+        <p class="subtext">Missing skills required by target employers that you need to learn:</p>
+        <div id="active-gaps-list" class="gaps-list">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- TAB 3: MY SKILLS -->
+      <div id="tab-skills" class="tab-content">
+        <div class="tab-header-row">
+          <h4>Verified Profile Skills</h4>
+          <span class="badge-match" id="skills-count-badge">0 Skills</span>
+        </div>
+        <p class="subtext">Skills detected from your uploaded resume and profile:</p>
+        <div id="user-skills-list" class="skills-list-grid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- TAB 4: ROADMAP -->
+      <div id="tab-roadmap" class="tab-content">
+        <div class="tab-header-row">
+          <h4>Learning Roadmap</h4>
+          <span class="badge-role" id="roadmap-timeframe-badge">1 Month</span>
+        </div>
+        <p class="subtext">Weekly structured tasks to bridge your identified skill gaps:</p>
+        <div id="roadmap-tasks-list" class="roadmap-tasks-container">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- TAB 5: SAVED RESOURCES -->
+      <div id="tab-saved" class="tab-content">
+        <div class="tab-header-row">
+          <h4>Saved Videos & Bookmarks</h4>
+          <span class="badge-blue" id="saved-count-badge">0 Saved</span>
+        </div>
+        <p class="subtext">Bookmarked learning lessons from YouTube and SkillSync:</p>
+        <div id="saved-videos-list" class="saved-videos-container">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- TAB 6: YOUTUBE ACTIVE VIDEO -->
+      <div id="tab-youtube" class="tab-content">
+        <div class="yt-tab-banner">
+          <span class="yt-tag">📺 YouTube Page Sync</span>
+        </div>
+
+        <div id="yt-active-video-box" class="yt-video-card">
+          <div class="yt-card-header">
+            <span class="yt-badge">Active Video Detected</span>
+            <span id="yt-gap-badge" class="badge-gap-pill" style="display: none;">! Skill Gap Match</span>
+          </div>
+          <h4 id="yt-video-title" class="yt-video-title">No YouTube video currently detected</h4>
+          
+          <div class="yt-video-meta">
+            <div>Skill: <strong id="yt-detected-skill">--</strong></div>
+            <div>Topic: <strong id="yt-detected-topic">--</strong></div>
+          </div>
+          <p id="yt-gap-desc" class="yt-gap-desc" style="display: none;"></p>
+          
+          <div class="yt-action-buttons">
+            <button id="yt-save-btn" class="btn btn-sm btn-outline">🔖 Save</button>
+            <button id="yt-roadmap-btn" class="btn btn-sm btn-primary">+ Roadmap</button>
+            <button id="yt-complete-btn" class="btn btn-sm btn-success">✓ Mark Done</button>
+          </div>
+          <div id="yt-action-msg" class="action-feedback"></div>
+        </div>
+
+        <div id="yt-no-video-hint" class="hint-card" style="display: none;">
+          <p>Open any learning video on YouTube.com and click this tab to auto-detect skills and add them to your roadmap!</p>
+        </div>
+      </div>
+
+      <!-- Footer Quick Action Links -->
+      <div class="bottom-action-bar">
+        <button id="open-full-dashboard-btn" class="btn btn-primary btn-sm flex-1">
+          🚀 Open Dashboard
+        </button>
+        <button id="open-skill-test-btn" class="btn btn-outline btn-sm">
+          📝 Skill Test
+        </button>
+      </div>
+    </div>
+
+    <!-- Persistent Extension Footer -->
+    <footer class="popup-footer">
+      <span>SkillSync v1.1.0 • AI-Powered Career Platform</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

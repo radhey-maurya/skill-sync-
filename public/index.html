@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillSync — AI-Powered Career & Skill-Gap Platform</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. WHITE NAVBAR (Requirement 5)
+       ========================================================================== -->
+  <header class="navbar">
+    <div class="container">
+      <!-- Left: Logo + SkillSync -->
+      <a href="#home" class="nav-brand">
+        <img src="assets/logo.svg" alt="SkillSync Logo" class="brand-icon-svg" />
+        <span>SkillSync</span>
+      </a>
+
+      <!-- Center Navigation Links -->
+      <nav>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#jobs" class="nav-link">Jobs</a></li>
+          <li><a href="#skill-analysis" class="nav-link">Skill Analysis</a></li>
+          <li><a href="#skill-analysis" class="nav-link">Skill Gap</a></li>
+          <li><a href="#roadmap" class="nav-link">Learning Roadmap</a></li>
+          <li><a href="#courses" class="nav-link">Courses</a></li>
+          <li><a href="#youtube" class="nav-link">YouTube Learning</a></li>
+          <li><a href="#test" class="nav-link">Skill Test</a></li>
+          <li><a href="#applications" class="nav-link">Applications</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right Navigation Actions -->
+      <div class="nav-actions">
+        <!-- Guest Actions -->
+        <div id="nav-guest-actions" style="display: flex; gap: 10px; align-items: center;">
+          <button class="btn btn-outline btn-sm open-login-btn">Login</button>
+          <button class="btn btn-primary btn-sm open-register-btn">Register</button>
+        </div>
+
+        <!-- Authenticated User Actions (After Login) -->
+        <div id="nav-user-actions" style="display: none; align-items: center; gap: 12px;">
+          <a href="#dashboard" class="btn btn-outline btn-sm" title="View Dashboard">
+            📊 Dashboard
+          </a>
+
+          <!-- User Menu Dropdown -->
+          <div class="nav-user-dropdown">
+            <button id="nav-user-avatar-btn" class="user-avatar-btn">
+              <span>👤</span>
+              <span id="nav-user-name">Alex Morgan</span>
+              <span style="font-size: 10px;">▼</span>
+            </button>
+
+            <div id="nav-user-menu-dropdown" class="user-menu-dropdown">
+              <a href="#dashboard" class="dropdown-item">📊 My Dashboard</a>
+              <a href="#test" class="dropdown-item">📝 Skill Tests</a>
+              <a href="#profile" class="dropdown-item">⚙️ Profile Settings</a>
+              <a href="#resume" class="dropdown-item">📄 My Resume</a>
+              <a href="#admin" id="nav-admin-link" class="dropdown-item" style="display: none; color: #1e40af; font-weight: 700;">
+                🛠️ Admin Panel
+              </a>
+              <div style="border-top: 1px solid #f1f5f9; margin: 4px 0;"></div>
+              <a href="#" id="nav-logout-btn" class="dropdown-item" style="color: #ef4444;">🚪 Logout</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="hamburger-btn" class="hamburger-btn" aria-label="Toggle navigation">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       MAIN CONTENT CONTAINER (SPA VIEWS)
+       ========================================================================== -->
+  <main id="app-root" style="flex: 1;">
+
+    <!-- ========================================================================
+         VIEW 1: HOME & HERO SECTION (Requirement 6 & 7)
+         ======================================================================== -->
+    <section id="home-view" class="app-view">
+      <!-- Hero Section -->
+      <div class="hero-section">
+        <div class="container hero-content">
+          <div class="hero-tagline-badge">
+            <span>⚡ AI-Powered Career Readiness & Skill-Gap Platform</span>
+          </div>
+
+          <h1 class="hero-heading">
+            Find Your Skill Gaps. Learn the Skills. Build Your Career.
+          </h1>
+
+          <p class="hero-subheading">
+            SkillSync compares your skills with job requirements, identifies missing skills, creates a learning roadmap, recommends courses and YouTube videos, and helps you track your journey toward your career goals.
+          </p>
+
+          <div class="hero-cta-btns">
+            <a href="#skill-analysis" class="btn btn-primary btn-lg">Analyze My Skills &rarr;</a>
+            <a href="#jobs" class="btn btn-outline btn-lg">Explore Jobs</a>
+          </div>
+
+          <!-- Hero Visual Flow (Requirement 6) -->
+          <div class="hero-flow-container">
+            <div class="flow-title">The Complete SkillSync Career Flow</div>
+            <div class="visual-flow-track">
+              <div class="flow-step-item">
+                <div class="flow-icon-circle">📄</div>
+                <span class="flow-step-label">Resume</span>
+              </div>
+              <span class="flow-arrow">&rarr;</span>
+
+              <div class="flow-step-item">
+                <div class="flow-icon-circle">🔍</div>
+                <span class="flow-step-label">Skill Analysis</span>
+              </div>
+              <span class="flow-arrow">&rarr;</span>
+
+              <div class="flow-step-item">
+                <div class="flow-icon-circle" style="color:var(--skill-match-green); border-color:var(--skill-match-green-border);">✓</div>
+                <span class="flow-step-label" style="color:var(--skill-match-green);">Skill Match</span>
+              </div>
+              <span class="flow-arrow">&rarr;</span>
+
+              <div class="flow-step-item">
+                <div class="flow-icon-circle" style="color:var(--skill-gap-amber-dark); border-color:var(--skill-gap-amber-border);">!</div>
+                <span class="flow-step-label" style="color:var(--skill-gap-amber-dark);">Skill Gap</span>
+              </div>
+              <span class="flow-arrow">&rarr;</span>
+
+              <div class="flow-step-item">
+                <div class="flow-icon-circle">📅</div>
+                <span class="flow-step-label">Learning Plan</span>
+              </div>
+              <span class="flow-arrow">&rarr;</span>
+
+              <div class="flow-step-item">
+                <div class="flow-icon-circle">📺</div>
+                <span class="flow-step-label">YouTube Learning</span>
+              </div>
+              <span class="flow-arrow">&rarr;</span>
+
+              <div class="flow-step-item">
+                <div class="flow-icon-circle">💼</div>
+                <span class="flow-step-label">Job Application</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- How SkillSync Works (5 Simple Steps - Requirement 7) -->
+      <section class="container section-padding">
+        <div class="section-header">
+          <h2>How SkillSync Works</h2>
+          <p>A simple, beginner-friendly five-step path from your current resume to your dream job offer.</p>
+        </div>
+
+        <div class="how-it-works-grid">
+          <!-- Step 1 -->
+          <div class="step-card">
+            <span class="step-number">01</span>
+            <h3>Create Profile</h3>
+            <p>Define your core background, desired job titles, and career milestones.</p>
+            <ul class="step-sublist">
+              <li>✓ Education & College</li>
+              <li>✓ Core Skills & Strengths</li>
+              <li>✓ Hands-on Experience</li>
+              <li>✓ Personal Projects</li>
+              <li>✓ Career Aspirations</li>
+            </ul>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="step-card">
+            <span class="step-number">02</span>
+            <h3>Upload Resume</h3>
+            <p>Upload your PDF or DOCX file for factual data extraction with zero guesswork.</p>
+            <ul class="step-sublist">
+              <li>✓ Detected Technical Skills</li>
+              <li>✓ Degree & Major</li>
+              <li>✓ Relevant Work History</li>
+              <li>✓ Key Engineering Projects</li>
+              <li>✓ Official Certifications</li>
+            </ul>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="step-card">
+            <span class="step-number">03</span>
+            <h3>Analyze Job Match</h3>
+            <p>Evaluate your profile against specific target vacancies to calculate match percentage.</p>
+            <ul class="step-sublist">
+              <li>✓ Calculate Exact Skill Match</li>
+              <li>✓ Highlight Matched Skills (Green)</li>
+              <li>✓ Pinpoint Skill Gaps (Amber)</li>
+              <li>✓ Level & Importance Breakdown</li>
+            </ul>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="step-card">
+            <span class="step-number">04</span>
+            <h3>Fix Skill Gaps</h3>
+            <p>Turn missing skills into an actionable learning plan with vetted video lessons.</p>
+            <ul class="step-sublist">
+              <li>✓ Personalized Roadmaps</li>
+              <li>✓ Curated Courses</li>
+              <li>✓ Connected YouTube Videos</li>
+              <li>✓ Weekly & Daily Pace Plans</li>
+              <li>✓ Extension Video Tracking</li>
+            </ul>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="step-card">
+            <span class="step-number">05</span>
+            <h3>Apply for Jobs</h3>
+            <p>Apply with confidence once your missing skills are bridged and verified.</p>
+            <ul class="step-sublist">
+              <li>✓ Informational Match Ratings</li>
+              <li>✓ Re-Analyze Learning Gains</li>
+              <li>✓ Track Pipeline Statuses</li>
+              <li>✓ Interview & Assessment Notes</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Purpose & Philosophy Banner (Requirement 1 & 38) -->
+      <section style="background:#ffffff; border-top:1px solid var(--border-subtle); border-bottom:1px solid var(--border-subtle); padding:60px 0;">
+        <div class="container" style="text-align:center; max-width:820px;">
+          <span class="badge badge-plan" style="font-size:0.9rem; padding:6px 14px; margin-bottom:14px;">
+            Core Philosophy
+          </span>
+          <h2 style="font-size:2.2rem; margin-bottom:18px; color:var(--primary-deep-blue);">
+            “SkillSync doesn't just show you the skills you are missing. It helps you learn them.”
+          </h2>
+          <p style="font-size:1.1rem; line-height:1.7; margin-bottom:30px; color:#475569;">
+            Most career websites stop at telling you you're unqualified. SkillSync connects every single missing skill—like Power BI, SQL JOINs, or Machine Learning—to concrete courses, curated YouTube videos, daily practice tasks, and browser extension tracking.
+          </p>
+
+          <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
+            <a href="#resume" class="btn btn-primary btn-lg">Upload Resume & Start</a>
+            <a href="#courses" class="btn btn-outline btn-lg">Browse Skill Courses</a>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ========================================================================
+         VIEW 2: USER DASHBOARD (Requirement 8)
+         ======================================================================== -->
+    <section id="dashboard-view" class="app-view" style="display:none;"></section>
+
+    <!-- ========================================================================
+         VIEW 3: RESUME UPLOAD & EXTRACTION (Requirement 9)
+         ======================================================================== -->
+    <section id="resume-view" class="app-view" style="display:none;"></section>
+
+    <!-- ========================================================================
+         VIEW 4: SKILL ANALYSIS & GAP ENGINE (Requirement 10, 11, 12, 26, 27)
+         ======================================================================== -->
+    <section id="skill-analysis-view" class="app-view" style="display:none;"></section>
+
+    <!-- ========================================================================
+         VIEW 5: LEARNING ROADMAP (Requirement 13 & 14)
+         ======================================================================== -->
+    <section id="roadmap-view" class="app-view" style="display:none;"></section>
+
+    <!-- ========================================================================
+         VIEW 6: COURSES (Requirement 15)
+         ======================================================================== -->
+    <section id="courses-view" class="app-view" style="display:none;"></section>
+
+    <!-- ========================================================================
+         VIEW 7: YOUTUBE LEARNING HUB (Requirement 16, 17, 18, 22, 23)
+         ======================================================================== -->
+    <section id="youtube-view" class="app-view" style="display:none;"></section>
+
+    <!-- ========================================================================
+         VIEW 8: JOBS (Requirement 28 & 29)
+         ======================================================================== -->
+    <section id="jobs-view" class="app-view" style="display:none;"></section>
+
+    <!-- ========================================================================
+         VIEW 9: APPLICATION TRACKER (Requirement 30)
+         ======================================================================== -->
+    <section id="applications-view" class="app-view" style="display:none;"></section>
+
+    <!-- ========================================================================
+         VIEW 10: PROFILE (Requirement 31)
+         ======================================================================== -->
+    <section id="profile-view" class="app-view" style="display:none;"></section>
+
+    <!-- ========================================================================
+         VIEW 11: ADMIN PANEL (Requirement 33)
+         ======================================================================== -->
+    <section id="admin-view" class="app-view" style="display:none;"></section>
+
+    <!-- ========================================================================
+         VIEW 12: SKILL ASSESSMENT & TEST CENTER
+         ======================================================================== -->
+    <section id="test-view" class="app-view" style="display:none;"></section>
+  </main>
+
+  <!-- ==========================================================================
+       LOGIN MODAL (Requirement 32)
+       ========================================================================== -->
+  <div id="login-modal" class="modal-overlay">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Sign In to SkillSync</h3>
+        <button class="modal-close-btn modal-close-trigger">&times;</button>
+      </div>
+      <form id="login-form">
+        <div class="modal-body">
+          <!-- 1-Click Demo Credentials Buttons (Requirement 32) -->
+          <div style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:var(--radius-md); padding:14px; margin-bottom:18px;">
+            <span style="display:block; font-size:0.8rem; font-weight:700; color:#0369a1; text-transform:uppercase; margin-bottom:8px;">
+              ⚡ Quick Demo 1-Click Login:
+            </span>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button type="button" id="demo-user-fill-btn" class="btn btn-primary btn-sm" style="flex:1;">
+                Demo User (demo@skillsync.com)
+              </button>
+              <button type="button" id="demo-admin-fill-btn" class="btn btn-outline btn-sm" style="flex:1;">
+                Demo Admin (admin@skillsync.com)
+              </button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="login-email">Email Address</label>
+            <input type="email" id="login-email" class="form-control" required placeholder="demo@skillsync.com" />
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" class="form-control" required placeholder="••••••••" />
+          </div>
+
+          <p style="font-size:0.85rem; text-align:center; margin-top:12px;">
+            Don't have an account? <a href="#" id="switch-to-register">Register here</a>
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline modal-close-trigger">Cancel</button>
+          <button type="submit" class="btn btn-primary">Sign In</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       REGISTER MODAL
+       ========================================================================== -->
+  <div id="register-modal" class="modal-overlay">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Create Your SkillSync Account</h3>
+        <button class="modal-close-btn modal-close-trigger">&times;</button>
+      </div>
+      <form id="register-form">
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="reg-name">Full Name *</label>
+            <input type="text" id="reg-name" class="form-control" required placeholder="Alex Morgan" />
+          </div>
+          <div class="form-group">
+            <label for="reg-email">Email Address *</label>
+            <input type="email" id="reg-email" class="form-control" required placeholder="alex@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="reg-career-goal">Target Career Goal</label>
+            <select id="reg-career-goal" class="form-control">
+              <option value="Data Analyst">Data Analyst</option>
+              <option value="Junior Data Scientist">Junior Data Scientist</option>
+              <option value="Frontend Developer">Frontend Developer</option>
+              <option value="Full Stack Engineer">Full Stack Engineer</option>
+              <option value="Cloud DevOps Associate">Cloud DevOps Associate</option>
+            </select>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+            <div class="form-group">
+              <label for="reg-password">Password *</label>
+              <input type="password" id="reg-password" class="form-control" required minlength="6" placeholder="Min. 6 chars" />
+            </div>
+            <div class="form-group">
+              <label for="reg-confirm-password">Confirm Password *</label>
+              <input type="password" id="reg-confirm-password" class="form-control" required minlength="6" placeholder="Confirm" />
+            </div>
+          </div>
+
+          <p style="font-size:0.85rem; text-align:center; margin-top:12px;">
+            Already have an account? <a href="#" id="switch-to-login">Sign in</a>
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline modal-close-trigger">Cancel</button>
+          <button type="submit" class="btn btn-primary">Create Account</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       JOB DETAILS MODAL
+       ========================================================================== -->
+  <div id="job-details-modal" class="modal-overlay">
+    <div class="modal-card" style="max-width:720px;">
+      <div class="modal-header">
+        <h3>Job Details & Requirement Analysis</h3>
+        <button class="modal-close-btn" onclick="document.getElementById('job-details-modal').classList.remove('active')">&times;</button>
+      </div>
+      <div id="job-details-content" class="modal-body">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       YOUTUBE EMBED PLAYER MODAL (Watch Video without leaving app)
+       ========================================================================== -->
+  <!-- ==========================================================================
+       YOUTUBE EMBED PLAYER MODAL (16:9 Responsive with Loading & Unavailable States)
+       ========================================================================== -->
+  <div id="video-modal" class="modal-overlay" onclick="if(event.target === this) youtube.closeVideoModal()">
+    <div class="modal-card" style="max-width:860px; background:#0f172a; border-color:#334155; box-shadow:0 25px 50px -12px rgba(0,0,0,0.5);">
+      <div class="modal-header" style="border-color:#1e293b; background:#0f172a;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="color:#38bdf8; font-size:18px;">▶</span>
+          <h3 id="video-modal-title" style="color:#ffffff; font-size:1.15rem; font-weight:700;">YouTube Learning Lesson</h3>
+        </div>
+        <button class="modal-close-btn" style="color:#94a3b8; font-size:26px; line-height:1;" onclick="youtube.closeVideoModal()" title="Close">&times;</button>
+      </div>
+
+      <!-- 16:9 Aspect Ratio Container (padding-bottom: 56.25%) -->
+      <div class="modal-body" style="padding:0; position:relative; padding-bottom:56.25%; height:0; overflow:hidden; background:#000000;">
+        <!-- Loading State Overlay -->
+        <div id="video-modal-loader" style="position:absolute; top:0; left:0; width:100%; height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; background:#0f172a; color:#ffffff; z-index:2; transition:opacity 0.25s ease;">
+          <div class="modal-spinner" style="width:44px; height:44px; border:4px solid rgba(56,189,248,0.2); border-top-color:#38bdf8; border-radius:50%; animation:spinLoader 0.9s linear infinite; margin-bottom:14px;"></div>
+          <span style="font-size:0.95rem; font-weight:600; color:#e2e8f0;">Loading YouTube Lesson...</span>
+        </div>
+
+        <!-- Video Unavailable Overlay (shown if embedding restricted or playback fails) -->
+        <div id="video-modal-unavailable" style="display:none; position:absolute; top:0; left:0; width:100%; height:100%; flex-direction:column; align-items:center; justify-content:center; background:#0f172a; color:#ffffff; text-align:center; padding:24px; z-index:3;">
+          <div style="font-size:42px; margin-bottom:12px;">⚠️</div>
+          <h4 style="color:#ffffff; font-size:1.3rem; margin-bottom:8px;">Video unavailable for embedded playback</h4>
+          <p style="color:#94a3b8; max-width:480px; font-size:0.92rem; margin-bottom:20px; line-height:1.5;">
+            This video cannot be played inside an embedded player due to YouTube or publisher playback restrictions. You can watch it directly on YouTube or explore another lesson in your roadmap.
+          </p>
+          <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center;">
+            <a id="video-modal-watch-external" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="background:#ef4444; border-color:#ef4444; color:#ffffff; padding:10px 20px; font-weight:700;">
+              Watch on YouTube
+            </a>
+            <button id="video-modal-try-another" class="btn btn-outline" style="color:#e2e8f0; border-color:#475569; padding:10px 20px;" onclick="youtube.tryAnotherLesson()">
+              Try Another Lesson
+            </button>
+          </div>
+        </div>
+
+        <!-- YouTube Responsive Iframe -->
+        <iframe id="video-modal-iframe" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0; z-index:1;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+
+      <div class="modal-footer" style="border-color:#1e293b; background:#0f172a; display:flex; justify-content:space-between; align-items:center;">
+        <span id="video-modal-topic-badge" class="badge" style="background:#1e293b; color:#38bdf8; border:1px solid #334155;">SkillSync Learning Player</span>
+        <button class="btn btn-outline btn-sm" style="color:#ffffff; border-color:#475569; padding:6px 16px;" onclick="youtube.closeVideoModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container"></div>
+
+  <!-- ==========================================================================
+       FOOTER (Deep navy/blue - Requirement 3 & 5)
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div style="display:flex; align-items:center; gap:8px; margin-bottom:12px;">
+            <img src="assets/logo.svg" alt="SkillSync Logo" style="width:28px; height:28px;" />
+            <h3 style="margin-bottom:0;">SkillSync</h3>
+          </div>
+          <p>
+            The comprehensive AI-powered career and skill-gap platform. From resume upload to verified learning and job placement.
+          </p>
+          <div style="margin-top:14px; font-size:0.85rem; color:#38bdf8;">
+            Discover &rarr; Analyze &rarr; Learn &rarr; Practice &rarr; Track &rarr; Apply
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul class="footer-links">
+            <li><a href="#jobs">Job Matches</a></li>
+            <li><a href="#skill-analysis">Skill Analysis</a></li>
+            <li><a href="#test">Skill Assessments</a></li>
+            <li><a href="#roadmap">Learning Roadmap</a></li>
+            <li><a href="#courses">Curated Courses</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Learning Hub</h4>
+          <ul class="footer-links">
+            <li><a href="#youtube">YouTube Videos</a></li>
+            <li><a href="javascript:void(0)" onclick="youtube.showExtensionInstructions()">Browser Extension</a></li>
+            <li><a href="#resume">Resume Extraction</a></li>
+            <li><a href="#applications">Application Tracker</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Account & Admin</h4>
+          <ul class="footer-links">
+            <li><a href="#dashboard">User Dashboard</a></li>
+            <li><a href="#profile">Profile Settings</a></li>
+            <li><a href="#admin">Admin Dashboard</a></li>
+            <li><a href="#" class="open-login-btn">Sign In</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 SkillSync Inc. All rights reserved. Built for career transformation.
+        </div>
+        <div style="display:flex; gap:16px;">
+          <span>Color Concept: Navy, Sky Blue, Green (Match), Amber (Gap)</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/resume.js"></script>
+  <script src="js/skillAnalysis.js"></script>
+  <script src="js/roadmap.js"></script>
+  <script src="js/courses.js"></script>
+  <script src="js/youtube.js"></script>
+  <script src="js/jobs.js"></script>
+  <script src="js/applications.js"></script>
+  <script src="js/profile.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/test.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
