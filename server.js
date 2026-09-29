@@ -89,12 +89,6 @@ app.use((err, req, res, next) => {
   });
 });
 
-const server = app.listen(PORT, () => {
-  console.log(`===============================================`);
-  console.log(`  SKILLSYNC PLATFORM IS LIVE ON PORT ${PORT}`);
-  console.log(`  Web URL:   http://localhost:${PORT}`);
-  console.log(`  API URL:   http://localhost:${PORT}/api/health`);
-  console.log(`===============================================`);
-});
 
-module.exports = { app, server };
+
+module.exports = app;
