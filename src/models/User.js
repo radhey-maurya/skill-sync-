@@ -17,6 +17,10 @@ const userSchema = new mongoose.Schema({
     type: String,
     required: [true, 'Password hash is required']
   },
+  isDisabled: {
+    type: Boolean,
+    default: false
+  },
   role: {
     type: String,
     enum: ['User', 'Admin'],
