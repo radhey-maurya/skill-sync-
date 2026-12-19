@@ -81,13 +81,14 @@ function isMongoConnected() {
 
 // Seed initial database (works for both Mongoose and local fallback)
 async function seedDefaultData() {
-  const demoUserEmail = (process.env.DEMO_USER_EMAIL || 'demo@skillsync.com').toLowerCase();
-  const demoUserPassword = process.env.DEMO_USER_PASSWORD || 'Demo@123';
-  const demoAdminEmail = (process.env.DEMO_ADMIN_EMAIL || 'admin@skillsync.com').toLowerCase();
-  const demoAdminPassword = process.env.DEMO_ADMIN_PASSWORD || 'Admin@123';
+  const demoAccountsEnabled = process.env.NODE_ENV !== 'production' && process.env.DEMO_ACCOUNTS_ENABLED === 'true';
+  const demoUserEmail = demoAccountsEnabled && process.env.DEMO_USER_EMAIL ? process.env.DEMO_USER_EMAIL.toLowerCase() : null;
+  const demoUserPassword = process.env.DEMO_USER_PASSWORD || '';
+  const demoAdminEmail = null; // Never seed a predictable administrator account.
+  const demoAdminPassword = '';
 
-  const userPasswordHash = await bcrypt.hash(demoUserPassword, 10);
-  const adminPasswordHash = await bcrypt.hash(demoAdminPassword, 10);
+  const userPasswordHash = demoUserEmail ? await bcrypt.hash(demoUserPassword, 10) : null;
+  const adminPasswordHash = null;
 
   if (isMongoConnected()) {
     try {
@@ -116,8 +117,8 @@ async function seedDefaultData() {
       }
 
       // Check Demo User
-      let demoUser = await User.findOne({ email: demoUserEmail });
-      if (!demoUser) {
+      let demoUser = demoUserEmail ? await User.findOne({ email: demoUserEmail }) : null;
+      if (demoUserEmail && !demoUser) {
         demoUser = await User.create({
           name: 'Alex Morgan',
           email: demoUserEmail,
@@ -165,8 +166,8 @@ async function seedDefaultData() {
       }
 
       // Check Demo Admin
-      let demoAdmin = await User.findOne({ email: demoAdminEmail });
-      if (!demoAdmin) {
+      let demoAdmin = demoAdminEmail ? await User.findOne({ email: demoAdminEmail }) : null;
+      if (demoAdminEmail && !demoAdmin) {
         demoAdmin = await User.create({
           name: 'SkillSync Administrator',
           email: demoAdminEmail,
@@ -244,8 +245,8 @@ async function seedDefaultData() {
     }
 
     // Demo User
-    let demoUser = localData.users.find(u => u.email === demoUserEmail);
-    if (!demoUser) {
+    let demoUser = demoUserEmail ? localData.users.find(u => u.email === demoUserEmail) : null;
+    if (demoUserEmail && !demoUser) {
       demoUser = {
         _id: generateId(),
         name: 'Alex Morgan',
@@ -295,8 +296,8 @@ async function seedDefaultData() {
     }
 
     // Demo Admin
-    let demoAdmin = localData.users.find(u => u.email === demoAdminEmail);
-    if (!demoAdmin) {
+    let demoAdmin = demoAdminEmail ? localData.users.find(u => u.email === demoAdminEmail) : null;
+    if (demoAdminEmail && !demoAdmin) {
       demoAdmin = {
         _id: generateId(),
         name: 'SkillSync Administrator',
