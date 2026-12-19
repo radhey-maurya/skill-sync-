@@ -1,14 +1,21 @@
 const jwt = require('jsonwebtoken');
 const { Users } = require('../models/store');
 
-const JWT_SECRET = process.env.JWT_SECRET || 'skillsync_super_secret_jwt_key_2026_secure';
+function getJwtSecret() {
+  const secret = process.env.JWT_SECRET;
+  if (secret) return secret;
+  if (process.env.NODE_ENV === 'production') {
+    throw new Error('JWT_SECRET must be configured in production.');
+  }
+  return 'local-development-only-change-me';
+}
 
 async function authenticate(req, res, next) {
   try {
     let token = null;
     const authHeader = req.headers.authorization;
     if (authHeader && authHeader.startsWith('Bearer ')) {
-      token = authHeader.split(' ')[1];
+      token = authHeader.slice(7);
     } else if (req.headers['x-auth-token']) {
       token = req.headers['x-auth-token'];
     }
@@ -17,45 +24,38 @@ async function authenticate(req, res, next) {
       return res.status(401).json({ success: false, message: 'Authorization required. Please log in.' });
     }
 
-    const decoded = jwt.verify(token, JWT_SECRET);
+    const decoded = jwt.verify(token, getJwtSecret());
     const user = await Users.findById(decoded.id);
-
-    if (!user) {
-      return res.status(401).json({ success: false, message: 'User session expired or user not found.' });
+    if (!user || user.isDisabled) {
+      return res.status(401).json({ success: false, message: 'User session expired or account unavailable.' });
     }
 
     req.user = user;
-    next();
+    return next();
   } catch (err) {
     return res.status(401).json({ success: false, message: 'Invalid or expired authentication token.' });
   }
 }
 
-// Optional authentication (for public pages that can show personalized data if logged in)
 async function optionalAuth(req, res, next) {
   try {
     const authHeader = req.headers.authorization;
     if (authHeader && authHeader.startsWith('Bearer ')) {
-      const token = authHeader.split(' ')[1];
-      const decoded = jwt.verify(token, JWT_SECRET);
+      const decoded = jwt.verify(authHeader.slice(7), getJwtSecret());
       const user = await Users.findById(decoded.id);
-      if (user) req.user = user;
+      if (user && !user.isDisabled) req.user = user;
     }
   } catch (err) {
-    // Ignore invalid token in optional auth
+    // Optional authentication intentionally ignores invalid or expired tokens.
   }
-  next();
+  return next();
 }
 
 function requireAdmin(req, res, next) {
   if (!req.user || req.user.role !== 'Admin') {
     return res.status(403).json({ success: false, message: 'Access denied: Administrator privileges required.' });
   }
-  next();
+  return next();
 }
 
-module.exports = {
-  authenticate,
-  optionalAuth,
-  requireAdmin
-};
+module.exports = { authenticate, optionalAuth, requireAdmin, getJwtSecret };
