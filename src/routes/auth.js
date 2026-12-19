@@ -25,6 +25,18 @@ router.post('/register', async (req, res) => {
       return res.status(400).json({ success: false, message: 'Please provide name, email, and password.' });
     }
 
+    if (typeof name !== 'string' || name.trim().length < 2 || name.trim().length > 80) {
+      return res.status(400).json({ success: false, message: 'Name must be between 2 and 80 characters.' });
+    }
+
+    if (typeof email !== 'string' || !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email.trim()) || email.length > 254) {
+      return res.status(400).json({ success: false, message: 'Please provide a valid email address.' });
+    }
+
+    if (typeof password !== 'string' || password.length < 10 || password.length > 128) {
+      return res.status(400).json({ success: false, message: 'Password must be between 10 and 128 characters.' });
+    }
+
     if (confirmPassword && password !== confirmPassword) {
       return res.status(400).json({ success: false, message: 'Passwords do not match.' });
     }
@@ -83,11 +95,11 @@ router.post('/login', async (req, res) => {
     const cleanEmail = email.toLowerCase().trim();
     const user = await Users.findOne({ email: cleanEmail });
 
-    if (!user) {
+    if (!user || user.isDisabled) {
       return res.status(401).json({ success: false, message: 'Invalid email or password.' });
     }
 
-    const isMatch = await bcrypt.compare(password, user.passwordHash);
+    const isMatch = user.passwordHash ? await bcrypt.compare(password, user.passwordHash) : false;
     if (!isMatch) {
       return res.status(401).json({ success: false, message: 'Invalid email or password.' });
     }
