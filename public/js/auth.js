@@ -3,6 +3,7 @@ const auth = {
   init() {
     this.bindEvents();
     this.updateNavbar();
+    this.validateSession();
   },
 
   isLoggedIn() {
@@ -78,32 +79,12 @@ const auth = {
       });
     }
 
-    // Demo User 1-Click
-    const demoUserBtn = document.getElementById('demo-user-fill-btn');
-    if (demoUserBtn) {
-      demoUserBtn.addEventListener('click', async () => {
-        document.getElementById('login-email').value = 'demo@skillsync.com';
-        document.getElementById('login-password').value = 'Demo@123';
-        await this.handleLogin('demo@skillsync.com', 'Demo@123');
-      });
-    }
-
-    // Demo Admin 1-Click
-    const demoAdminBtn = document.getElementById('demo-admin-fill-btn');
-    if (demoAdminBtn) {
-      demoAdminBtn.addEventListener('click', async () => {
-        document.getElementById('login-email').value = 'admin@skillsync.com';
-        document.getElementById('login-password').value = 'Admin@123';
-        await this.handleLogin('admin@skillsync.com', 'Admin@123');
-      });
-    }
-
     // Login Form Submit
     const loginForm = document.getElementById('login-form');
     if (loginForm) {
       loginForm.addEventListener('submit', async (e) => {
         e.preventDefault();
-        const email = document.getElementById('login-email').value;
+        const email = document.getElementById('login-email').value.trim();
         const password = document.getElementById('login-password').value;
         await this.handleLogin(email, password);
       });
@@ -119,6 +100,11 @@ const auth = {
         const password = document.getElementById('reg-password').value;
         const confirmPassword = document.getElementById('reg-confirm-password').value;
         const role = document.getElementById('reg-career-goal')?.value || 'Data Analyst';
+
+        if (password.length < 10) {
+          api.showToast('Use a password with at least 10 characters.', 'error');
+          return;
+        }
 
         if (password !== confirmPassword) {
           api.showToast('Passwords do not match', 'error');
@@ -149,6 +135,18 @@ const auth = {
       });
     }
 
+    // Password visibility toggles
+    document.querySelectorAll('[data-toggle-password]').forEach(button => {
+      button.addEventListener('click', () => {
+        const input = document.getElementById(button.dataset.togglePassword);
+        if (!input) return;
+        const reveal = input.type === 'password';
+        input.type = reveal ? 'text' : 'password';
+        button.textContent = reveal ? 'Hide' : 'Show';
+        button.setAttribute('aria-pressed', String(reveal));
+      });
+    });
+
     // Logout
     const logoutBtn = document.getElementById('nav-logout-btn');
     if (logoutBtn) {
@@ -173,8 +171,12 @@ const auth = {
   },
 
   async handleLogin(email, password) {
+    if (!email || !password) {
+      api.showToast('Enter your email address and password.', 'error');
+      return;
+    }
     try {
-      const res = await api.post('/auth/login', { email, password });
+      const res = await api.post('/auth/login', { email: email.trim(), password });
       if (res.success) {
         api.setToken(res.token);
         api.setUser(res.user);
@@ -196,7 +198,23 @@ const auth = {
     }
   },
 
+  async validateSession() {
+    if (!api.getToken()) return;
+    try {
+      const res = await api.get('/auth/me');
+      if (res.success && res.user) {
+        api.setUser(res.user);
+        this.updateNavbar();
+      }
+    } catch (error) {
+      api.setToken(null);
+      api.setUser(null);
+      this.updateNavbar();
+    }
+  },
+
   handleLogout() {
+    api.post('/auth/logout', {}).catch(() => {});
     api.setToken(null);
     api.setUser(null);
     this.updateNavbar();
