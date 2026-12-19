@@ -29,7 +29,7 @@ router.post('/register', async (req, res) => {
       return res.status(400).json({ success: false, message: 'Name must be between 2 and 80 characters.' });
     }
 
-    if (typeof email !== 'string' || !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email.trim()) || email.length > 254) {
+    if (typeof email !== 'string' || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim()) || email.length > 254) {
       return res.status(400).json({ success: false, message: 'Please provide a valid email address.' });
     }
 
