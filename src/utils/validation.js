@@ -1,5 +1,5 @@
 function isValidEmail(email) {
-  return typeof email === 'string' && email.length <= 254 && /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email.trim());
+  return typeof email === 'string' && email.length <= 254 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
 }
 
 function isValidPassword(password) {
