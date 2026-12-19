@@ -41,10 +41,6 @@ router.post('/register', async (req, res) => {
       return res.status(400).json({ success: false, message: 'Passwords do not match.' });
     }
 
-    if (password.length < 6) {
-      return res.status(400).json({ success: false, message: 'Password must be at least 6 characters.' });
-    }
-
     const cleanEmail = email.toLowerCase().trim();
     const existing = await Users.findOne({ email: cleanEmail });
     if (existing) {
@@ -86,10 +82,18 @@ router.post('/register', async (req, res) => {
 // POST /api/auth/login
 router.post('/login', async (req, res) => {
   try {
-    const { email, password } = req.body;
+    const { email, password } = req.body || {};
 
-    if (!email || !password) {
+    if (typeof email !== 'string' || typeof password !== 'string' || !email.trim() || !password) {
       return res.status(400).json({ success: false, message: 'Email and password are required.' });
+    }
+
+    if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      return res.status(400).json({ success: false, message: 'Please provide a valid email address.' });
+    }
+
+    if (password.length > 128) {
+      return res.status(400).json({ success: false, message: 'Password must not exceed 128 characters.' });
     }
 
     const cleanEmail = email.toLowerCase().trim();
