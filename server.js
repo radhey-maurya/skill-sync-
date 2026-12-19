@@ -20,21 +20,36 @@ const { router: testsRoutes } = require('./src/routes/tests');
 const app = express();
 const PORT = process.env.PORT || 5000;
 
-// Connect to Database
-connectDB();
+// Database connection is awaited by the API gate below. This avoids
+// serving requests before MongoDB is ready in serverless environments.
 
-// Global Middleware
+// Restrict cross-origin API access to explicitly trusted frontends.
+const allowedOrigins = new Set(
+  (process.env.CORS_ORIGINS || 'https://skill-sync-iota-nine.vercel.app')
+    .split(',')
+    .map(origin => origin.trim())
+    .filter(Boolean)
+);
 app.use(cors({
-  origin: '*',
-  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
-  allowedHeaders: ['Content-Type', 'Authorization', 'x-auth-token']
+  origin(origin, callback) {
+    if (!origin || allowedOrigins.has(origin)) return callback(null, true);
+    return callback(null, false);
+  },
+  methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization', 'x-auth-token'],
+  credentials: true
 }));
 
-// Permissive CSP allowing YouTube embeds and educational asset images
+// Baseline security headers. Inline styles/scripts remain enabled for the
+// current static frontend; unsafe-eval and wildcard sources are not allowed.
 app.use((req, res, next) => {
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+  res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
   res.setHeader(
-    "Content-Security-Policy",
-    "default-src 'self' 'unsafe-inline' 'unsafe-eval' *; frame-src 'self' https://www.youtube.com https://youtube.com https://*.youtube.com; img-src 'self' data: https: blob:; media-src 'self' https: blob:;"
+    'Content-Security-Policy',
+    "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https: blob:; font-src 'self' data:; connect-src 'self' https://www.googleapis.com; frame-src 'self' https://www.youtube.com https://youtube.com https://www.youtube-nocookie.com; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'self';"
   );
   next();
 });
@@ -47,6 +62,20 @@ app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 // Serve Static Frontend Assets
 app.use(express.static(path.join(__dirname, 'public')));
+
+// Ensure MongoDB Atlas is connected before any API route reads or writes data.
+app.use('/api', async (req, res, next) => {
+  try {
+    await connectDB();
+    return next();
+  } catch (error) {
+    console.error('[SkillSync] Database unavailable:', error.message);
+    return res.status(503).json({
+      success: false,
+      message: 'The service is temporarily unavailable because the database is not connected.'
+    });
+  }
+});
 
 // API Routes
 app.use('/api/auth', authRoutes);
@@ -85,7 +114,7 @@ app.use((err, req, res, next) => {
   console.error('Unhandled server error:', err.stack);
   res.status(500).json({
     success: false,
-    message: err.message || 'Internal server error occurred.'
+    message: process.env.NODE_ENV === 'production' ? 'Internal server error occurred.' : (err.message || 'Internal server error occurred.')
   });
 });
 
