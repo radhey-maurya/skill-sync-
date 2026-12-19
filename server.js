@@ -63,6 +63,16 @@ app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 // Serve Static Frontend Assets
 app.use(express.static(path.join(__dirname, 'public')));
 
+// Health check is intentionally available even when the database is not configured.
+app.get('/api/health', (req, res) => {
+  res.json({
+    status: 'ok',
+    service: 'SkillSync API',
+    database: require('mongoose').connection.readyState === 1 ? 'connected' : 'not-connected',
+    timestamp: new Date().toISOString()
+  });
+});
+
 // Ensure MongoDB Atlas is connected before any API route reads or writes data.
 app.use('/api', async (req, res, next) => {
   try {
@@ -90,15 +100,6 @@ app.use('/api/youtube', youtubeRoutes);
 app.use('/api/applications', applicationRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/tests', testsRoutes);
-
-// Health check endpoint
-app.get('/api/health', (req, res) => {
-  res.json({
-    status: 'ok',
-    service: 'SkillSync API',
-    timestamp: new Date().toISOString()
-  });
-});
 
 // Single-page navigation fallback for frontend routing
 app.get('*', (req, res) => {
