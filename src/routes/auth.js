@@ -3,16 +3,15 @@ const router = express.Router();
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const { Users } = require('../models/store');
-const { authenticate } = require('../middleware/auth');
+const { authenticate, getJwtSecret } = require('../middleware/auth');
 
-const JWT_SECRET = process.env.JWT_SECRET || 'skillsync_super_secret_jwt_key_2026_secure';
 const JWT_EXPIRES_IN = process.env.JWT_EXPIRES_IN || '7d';
 
 // Generate Token helper
 function signToken(user) {
   return jwt.sign(
     { id: user._id, email: user.email, role: user.role, name: user.name },
-    JWT_SECRET,
+    getJwtSecret(),
     { expiresIn: JWT_EXPIRES_IN }
   );
 }
@@ -109,37 +108,29 @@ router.post('/login', async (req, res) => {
   }
 });
 
-// POST /api/auth/demo-login
+// Demo login is intentionally unavailable in production.
+// In development it is opt-in and never grants an administrator account.
 router.post('/demo-login', async (req, res) => {
+  if (process.env.NODE_ENV === 'production' || process.env.DEMO_ACCOUNTS_ENABLED !== 'true') {
+    return res.status(404).json({ success: false, message: 'Demo login is disabled.' });
+  }
+
   try {
-    const isRoleAdmin = req.body?.role === 'admin' || req.query?.role === 'admin';
-    const targetEmail = isRoleAdmin
-      ? (process.env.DEMO_ADMIN_EMAIL || 'admin@skillsync.com').toLowerCase()
-      : (process.env.DEMO_USER_EMAIL || 'demo@skillsync.com').toLowerCase();
-
-    let user = await Users.findOne({ email: targetEmail });
-    if (!user) {
-      const allUsers = await Users.find({});
-      user = allUsers.find(u => (isRoleAdmin ? u.role === 'Admin' : u.role !== 'Admin')) || allUsers[0];
+    const targetEmail = (process.env.DEMO_USER_EMAIL || '').toLowerCase();
+    if (!targetEmail) {
+      return res.status(404).json({ success: false, message: 'Demo account is not configured.' });
     }
-
-    if (!user) {
+    const user = await Users.findOne({ email: targetEmail });
+    if (!user || user.role === 'Admin') {
       return res.status(404).json({ success: false, message: 'Demo account not found.' });
     }
-
     const token = signToken(user);
     const userSafe = { ...user };
     delete userSafe.passwordHash;
-
-    res.json({
-      success: true,
-      message: `Demo login successful (${user.role}).`,
-      token,
-      user: userSafe
-    });
+    return res.json({ success: true, message: 'Demo login successful.', token, user: userSafe });
   } catch (err) {
     console.error('Demo login error:', err);
-    res.status(500).json({ success: false, message: 'Server error during demo login.' });
+    return res.status(500).json({ success: false, message: 'Server error during demo login.' });
   }
 });
 
