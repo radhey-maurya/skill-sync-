@@ -4,6 +4,7 @@ const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const { Users } = require('../models/store');
 const { authenticate, getJwtSecret } = require('../middleware/auth');
+const { isValidEmail, isValidPassword } = require('../utils/validation');
 
 const JWT_EXPIRES_IN = process.env.JWT_EXPIRES_IN || '7d';
 
@@ -33,7 +34,7 @@ router.post('/register', async (req, res) => {
       return res.status(400).json({ success: false, message: 'Please provide a valid email address.' });
     }
 
-    if (typeof password !== 'string' || password.length < 10 || password.length > 128) {
+    if (!isValidPassword(password)) {
       return res.status(400).json({ success: false, message: 'Password must be between 10 and 128 characters.' });
     }
 
@@ -92,7 +93,7 @@ router.post('/login', async (req, res) => {
       return res.status(400).json({ success: false, message: 'Please provide a valid email address.' });
     }
 
-    if (password.length > 128) {
+    if (typeof password !== 'string' || password.length > 128) {
       return res.status(400).json({ success: false, message: 'Password must not exceed 128 characters.' });
     }
 
