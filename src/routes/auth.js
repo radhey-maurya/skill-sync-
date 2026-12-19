@@ -19,7 +19,7 @@ function signToken(user) {
 // POST /api/auth/register
 router.post('/register', async (req, res) => {
   try {
-    const { name, email, password, confirmPassword, preferredJobRole } = req.body;
+    const { name, email, password, confirmPassword, preferredJobRole } = req.body || {};
 
     if (!name || !email || !password) {
       return res.status(400).json({ success: false, message: 'Please provide name, email, and password.' });
@@ -37,7 +37,7 @@ router.post('/register', async (req, res) => {
       return res.status(400).json({ success: false, message: 'Password must be between 10 and 128 characters.' });
     }
 
-    if (confirmPassword && password !== confirmPassword) {
+    if (confirmPassword !== undefined && password !== confirmPassword) {
       return res.status(400).json({ success: false, message: 'Passwords do not match.' });
     }
 
